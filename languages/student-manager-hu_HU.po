@@ -1,0 +1,2738 @@
+# Hungarian translation for Student Manager
+# Copyright (C) 2025 Student Manager
+# This file is distributed under the same license as the Student Manager package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Student Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-23 01:47+0200\n"
+"PO-Revision-Date: 2025-09-14 20:55+0200\n"
+"Last-Translator: Student Manager Team\n"
+"Language-Team: Hungarian\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Students"
+msgstr "Tanulók"
+
+msgid "All Students"
+msgstr "Összes Tanuló"
+
+msgid "Add New Student"
+msgstr "Új Tanuló Hozzáadása"
+
+msgid "Import CSV"
+msgstr "CSV Importálás"
+
+msgid "Reports"
+msgstr "Jelentések"
+
+msgid "Student Coordinator"
+msgstr "Tanuló Koordinátor"
+
+msgid "Add New"
+msgstr "Új Hozzáadása"
+
+msgid "Back to List"
+msgstr "Vissza a Listához"
+
+msgid "Add Hours"
+msgstr "Órák Hozzáadása"
+
+msgid "Student Saved Successfully"
+msgstr "Tanuló Sikeresen Mentve"
+
+msgid "Birth Place"
+msgstr "Születési Hely"
+
+msgid "Practice Hours"
+msgstr "Gyakorlati Órák"
+
+msgid "Internal Code"
+msgstr "Belső Kód"
+
+msgid "Financial Summary"
+msgstr "Pénzügyi Összesítő"
+
+msgid "Date"
+msgstr "Dátum"
+
+msgid "Course"
+msgstr "Kurzus"
+
+msgid "Total Amount"
+msgstr "Teljes Összeg"
+
+msgid "Paid Amount"
+msgstr "Befizetett Összeg"
+
+msgid "Due Amount"
+msgstr "Esedékes Összeg"
+
+msgid "Status"
+msgstr "Státusz"
+
+msgid "Metric"
+msgstr "Mutató"
+
+msgid "Amount"
+msgstr "Összeg"
+
+msgid "Description"
+msgstr "Leírás"
+
+msgid "Total Paid"
+msgstr "Összes Befizetett"
+
+msgid "Total Due"
+msgstr "Összes Esedékes"
+
+msgid "No documents available"
+msgstr "Nincsenek elérhető dokumentumok"
+
+msgid "There are currently no documents available for your year level."
+msgstr "Jelenleg nincsenek elérhető dokumentumok az Ön évfolyamához."
+
+#: includes/class-year-levels.php:51
+msgid "Year Levels Management"
+msgstr "Évfolyam Kezelés"
+
+#: includes/class-year-levels.php:54
+msgid "Add New Year Level"
+msgstr "Új Évfolyam Hozzáadása"
+
+#: includes/class-year-levels.php:67
+msgid "e.g., \"1st Year\", \"2nd Year\", \"Final Year\""
+msgstr "pl. \"1. évfolyam\", \"2. évfolyam\", \"Záró évfolyam\""
+
+#: includes/class-year-levels.php:75
+msgid "Short code, e.g., \"Y1\", \"Y2\", \"FINAL\""
+msgstr "Rövid kód, pl. \"E1\", \"E2\", \"ZARO\""
+
+#: includes/class-year-levels.php:86
+msgid "Optional description for this year level"
+msgstr "Opcionális leírás ehhez az évfolyamhoz"
+
+#: includes/class-year-levels.php:94
+msgid "Lower numbers appear first in lists"
+msgstr "Az alacsonyabb számok jelennek meg először a listákban"
+
+#: includes/class-year-levels.php:101
+msgid "Save Year Level"
+msgstr "Évfolyam Mentése"
+
+#: includes/class-year-levels.php:111
+msgid "Existing Year Levels"
+msgstr "Meglévő Évfolyamok"
+
+#: includes/class-year-levels.php:113
+msgid "No year levels created yet."
+msgstr "Még nincsenek létrehozott évfolyamok."
+
+#: includes/class-year-levels.php:232
+msgid "Error saving year level."
+msgstr "Hiba az évfolyam mentésekor."
+
+#: includes/class-year-levels.php:243
+msgid "Are you sure you want to delete this year level?"
+msgstr "Biztosan törölni szeretné ezt az évfolyamot?"
+
+#: includes/class-year-levels.php:258
+msgid "Error deleting year level."
+msgstr "Hiba az évfolyam törlésekor."
+
+#: includes/class-year-levels.php:291
+msgid "Name and code are required."
+msgstr "A név és kód megadása kötelező."
+
+#: includes/class-courses.php:51
+msgid "Courses Management"
+msgstr "Kurzusok Kezelése"
+
+#: includes/class-courses.php:54
+msgid "Add New Course"
+msgstr "Új Kurzus Hozzáadása"
+
+#: includes/class-courses.php:64
+msgid "Course Name"
+msgstr "Kurzus Neve"
+
+#: includes/class-courses.php:67
+msgid "e.g., \"Mathematics\", \"English Literature\", \"Computer Science\""
+msgstr "pl. \"Matematika\", \"Angol Irodalom\", \"Számítástechnika\""
+
+#: includes/class-courses.php:72
+msgid "Course Code"
+msgstr "Kurzus Kódja"
+
+#: includes/class-courses.php:75
+msgid "Short code, e.g., \"MATH101\", \"ENG201\", \"CS301\""
+msgstr "Rövid kód, pl. \"MAT101\", \"ANG201\", \"SZT301\""
+
+#: includes/class-courses.php:86
+msgid "Optional description for this course"
+msgstr "Opcionális leírás ehhez a kurzushoz"
+
+#: includes/class-courses.php:101
+msgid "Save Course"
+msgstr "Kurzus Mentése"
+
+#: includes/class-courses.php:111
+msgid "Existing Courses"
+msgstr "Meglévő Kurzusok"
+
+#: includes/class-courses.php:113
+msgid "No courses created yet."
+msgstr "Még nincsenek létrehozott kurzusok."
+
+#: includes/class-courses.php:119
+msgid "Course Name"
+msgstr "Kurzus Neve"
+
+#: templates/admin/schedule-editor.php:2
+msgid "Schedule Editor"
+msgstr "Órarend Szerkesztő"
+
+#: templates/admin/schedule-editor.php:6
+msgid "Existing Schedules"
+msgstr "Meglévő Órarendek"
+
+#: templates/admin/schedule-editor.php:8
+msgid "No schedules created yet."
+msgstr "Még nincsenek létrehozott órarendek."
+
+#: templates/admin/schedule-editor.php:14
+msgid "Title"
+msgstr "Cím"
+
+#: templates/admin/schedule-editor.php:15
+msgid "Year Level"
+msgstr "Évfolyam"
+
+#: templates/admin/schedule-editor.php:17
+msgid "Shortcode"
+msgstr "Rövidkód"
+
+#: templates/admin/schedule-editor.php:18
+msgid "Created"
+msgstr "Létrehozva"
+
+#: templates/admin/schedule-editor.php:35
+msgid "All Year Levels"
+msgstr "Minden Évfolyam"
+
+#: templates/admin/schedule-editor.php:40
+msgid "Active"
+msgstr "Aktív"
+
+#: templates/admin/schedule-editor.php:42
+msgid "Inactive"
+msgstr "Inaktív"
+
+#: templates/admin/schedule-editor.php:50
+msgid "Copy shortcode"
+msgstr "Rövidkód másolása"
+
+#: templates/admin/schedule-editor.php:75
+msgid "Create New Schedule"
+msgstr "Új Órarend Létrehozása"
+
+#: templates/admin/schedule-editor.php:84
+msgid "Create New Schedule"
+msgstr "Új Órarend Létrehozása"
+
+#: templates/admin/schedule-editor.php:93
+msgid "Schedule Title"
+msgstr "Órarend Címe"
+
+#: templates/admin/schedule-editor.php:94
+msgid "e.g., Weekly Schedule, Exam Schedule"
+msgstr "pl. Heti Órarend, Vizsga Órarend"
+
+#: templates/admin/schedule-editor.php:97
+msgid "Header Color"
+msgstr "Fejléc Színe"
+
+#: templates/admin/schedule-editor.php:136
+msgid "Time, Monday, Tuesday, Wednesday, Thursday, Friday"
+msgstr "Idő, Hétfő, Kedd, Szerda, Csütörtök, Péntek"
+
+#: templates/admin/schedule-editor.php:137
+msgid "Enter column names separated by commas"
+msgstr "Adja meg az oszlopneveket vesszővel elválasztva"
+
+#: includes/class-shortcodes.php:719
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-shortcodes.php:871
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-shortcodes.php:1017
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-shortcodes.php:1877
+msgid "Upload Date"
+msgstr "Feltöltés Dátuma"
+
+#: includes/class-shortcodes.php:1878
+msgid "Action"
+msgstr "Művelet"
+
+#: templates/admin/settings.php:617
+msgid "Important:"
+msgstr "Fontos:"
+
+#: templates/admin/settings.php:618
+msgid "This shortcode only works when \"Enable automatic student creation\" is enabled in the settings above."
+msgstr "Ez a shortcode csak akkor működik, ha a fenti beállításokban be van kapcsolva az \"Automatikus tanuló létrehozás engedélyezése\" opció."
+
+#: templates/admin/schedule-editor.php:151
+msgid "Add Row"
+msgstr "Sor Hozzáadása"
+
+#: templates/admin/schedule-editor.php:159
+msgid "Save Schedule"
+msgstr "Órarend Mentése"
+
+#: templates/admin/schedule-editor.php:162
+msgid "Cancel"
+msgstr "Mégse"
+
+#: templates/admin/schedule-editor.php:446
+msgid "Edit Schedule"
+msgstr "Órarend Szerkesztése"
+
+#: templates/admin/schedule-editor.php:484
+msgid "Are you sure you want to delete this schedule?"
+msgstr "Biztosan törölni szeretné ezt az órarendet?"
+
+#: templates/admin/schedule-editor.php:574
+msgid "Delete Row"
+msgstr "Sor Törlése"
+
+#: includes/class-document-library.php:65
+msgid "Document Library Management"
+msgstr "Dokumentumtár Kezelés"
+
+#: includes/class-document-library.php:68
+msgid "Upload New Document"
+msgstr "Új Dokumentum Feltöltése"
+
+#: includes/class-document-library.php:88
+msgid "Optional description for the document"
+msgstr "Opcionális leírás a dokumentumhoz"
+
+#: includes/class-document-library.php:96
+msgid "All Year Levels"
+msgstr "Minden Évfolyam"
+
+#: includes/class-document-library.php:131
+msgid "Allowed formats: PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX, TXT, JPG, JPEG, PNG, GIF"
+msgstr "Engedélyezett formátumok: PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX, TXT, JPG, JPEG, PNG, GIF"
+
+#: includes/class-document-library.php:159
+msgid "Upload Document"
+msgstr "Dokumentum Feltöltése"
+
+#: includes/class-document-library.php:169
+msgid "Existing Documents"
+msgstr "Meglévő Dokumentumok"
+
+#: includes/class-document-library.php:171
+msgid "No documents uploaded yet."
+msgstr "Még nincsenek feltöltött dokumentumok."
+
+#: includes/class-document-library.php:181
+msgid "File"
+msgstr "Fájl"
+
+#: includes/class-document-library.php:182
+msgid "Size"
+msgstr "Méret"
+
+#: includes/class-document-library.php:183
+msgid "Downloads"
+msgstr "Letöltések"
+
+#: includes/class-document-library.php:184
+msgid "Visibility"
+msgstr "Láthatóság"
+
+#: includes/class-document-library.php:185
+msgid "Uploaded"
+msgstr "Feltöltve"
+
+#: includes/class-document-library.php:227
+msgid "Download"
+msgstr "Letöltés"
+
+#: includes/class-document-library.php:360
+msgid "Are you sure you want to delete this document?"
+msgstr "Biztosan törölni szeretné ezt a dokumentumot?"
+
+#: templates/admin/students-list.php:41
+msgid "Filter"
+msgstr "Szűrő"
+
+#: templates/admin/students-list.php:58
+msgid "Search students..."
+msgstr "Tanulók keresése..."
+
+#: templates/admin/students-list.php:67
+msgid "Search"
+msgstr "Keresés"
+
+#: includes/class-admin.php:153
+msgid "Search users..."
+msgstr "Felhasználók keresése..."
+
+#: includes/class-admin.php:154
+msgid "Search FluentCRM contacts..."
+msgstr "FluentCRM kontaktok keresése..."
+
+#: templates/admin/student-form.php:30
+msgid "Fill in the student details below. You can connect to a WordPress user or FluentCRM contact, or provide personal information directly."
+msgstr "Töltse ki az alábbi tanuló adatokat. Kapcsolódhat WordPress felhasználóhoz vagy FluentCRM kontakthoz, vagy közvetlenül megadhatja a személyes információkat."
+
+#: templates/admin/student-form.php:46
+msgid "WordPress User"
+msgstr "WordPress Felhasználó"
+
+#: templates/admin/student-form.php:58
+msgid "Select a WordPress user to associate with this student."
+msgstr "Válasszon egy WordPress felhasználót, amelyet ehhez a tanulóhoz társít."
+
+#: templates/admin/student-form.php:64
+msgid "FluentCRM Contact"
+msgstr "FluentCRM Kontakt"
+
+#: templates/admin/student-form.php:69
+msgid "Contact ID: "
+msgstr "Kontakt ID: "
+
+#: templates/admin/student-form.php:73
+msgid "Select a FluentCRM contact to associate with this student."
+msgstr "Válasszon egy FluentCRM kontaktot, amelyet ehhez a tanulóhoz társít."
+
+#: templates/admin/student-form.php:84
+msgid "Select Year Level"
+msgstr "Évfolyam Kiválasztása"
+
+#: templates/admin/student-form.php:94
+msgid "Select the year level for this student."
+msgstr "Válassza ki az évfolyamot ehhez a tanulóhoz."
+
+#: templates/admin/student-form.php:103
+msgid "Optional internal identifier for this student."
+msgstr "Opcionális belső azonosító ehhez a tanulóhoz."
+
+#: templates/admin/student-form.php:121
+msgid "Personal Information"
+msgstr "Személyes Információk"
+
+#: templates/admin/student-form.php:129
+msgid "Enter first name..."
+msgstr "Keresztnév megadása..."
+
+#: templates/admin/student-form.php:137
+msgid "Enter last name..."
+msgstr "Vezetéknév megadása..."
+
+#: templates/admin/student-form.php:171
+msgid "Enter email address..."
+msgstr "E-mail cím megadása..."
+
+#: templates/admin/student-form.php:179
+msgid "Enter phone number..."
+msgstr "Telefonszám megadása..."
+
+#: templates/admin/student-form.php:202
+msgid "Address Information"
+msgstr "Cím Információk"
+
+#: templates/admin/student-form.php:210
+msgid "Enter full address..."
+msgstr "Teljes cím megadása..."
+
+#: templates/admin/student-form.php:218
+msgid "Enter city..."
+msgstr "Város megadása..."
+
+#: templates/admin/student-form.php:234
+msgid "Enter country..."
+msgstr "Ország megadása..."
+
+#: templates/admin/students-list.php:48
+msgid "Showing %d of %d students"
+msgstr "%d tanuló megjelenítése %d-ból"
+
+#: templates/admin/students-list.php:77
+msgid "Page %d of %d"
+msgstr "%d. oldal %d-ból"
+
+#: templates/admin/students-list.php:139
+msgid "Unknown"
+msgstr "Ismeretlen"
+
+#: templates/admin/schedule-editor.php:102
+msgid "Choose the color for the schedule header"
+msgstr "Válassza ki az órarend fejléc színét"
+
+#: templates/admin/schedule-editor.php:120
+msgid "Active Schedule"
+msgstr "Aktív Órarend"
+
+#: templates/admin/schedule-editor.php:122
+msgid "Uncheck to disable this schedule"
+msgstr "Vegye ki a jelölést az órarend letiltásához"
+
+#: templates/admin/schedule-editor.php:135
+msgid "Column Names"
+msgstr "Oszlop Nevek"
+
+#: templates/admin/schedule-editor.php:136
+msgid "Time, Monday, Tuesday, Wednesday, Thursday, Friday"
+msgstr "Idő, Hétfő, Kedd, Szerda, Csütörtök, Péntek"
+
+#: templates/admin/schedule-editor.php:137
+msgid "Enter column names separated by commas"
+msgstr "Adja meg az oszlopneveket vesszővel elválasztva"
+
+#: includes/class-shortcodes.php:719
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-shortcodes.php:871
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-shortcodes.php:1017
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-shortcodes.php:1877
+msgid "Upload Date"
+msgstr "Feltöltés Dátuma"
+
+#: includes/class-shortcodes.php:1878
+msgid "Action"
+msgstr "Művelet"
+
+#: templates/admin/settings.php:607
+msgid "Provides a registration form for new students to create their accounts and profiles."
+msgstr "Regisztrációs űrlapot biztosít új tanulók számára fiókjuk és profiljuk létrehozásához."
+
+#: templates/admin/settings.php:617
+msgid "Important:"
+msgstr "Fontos:"
+
+#: templates/admin/settings.php:618
+msgid "This shortcode only works when \"Enable automatic student creation\" is enabled in the settings above."
+msgstr "Ez a shortcode csak akkor működik, ha a fenti beállításokban be van kapcsolva az \"Automatikus tanuló létrehozás engedélyezése\" opció."
+
+#: templates/admin/settings.php:626
+msgid "Shows student registration form"
+msgstr "Tanuló regisztrációs űrlap megjelenítése"
+
+#: templates/admin/settings.php:40
+msgid "General"
+msgstr "Általános"
+
+#: templates/admin/settings.php:47
+msgid "FluentCRM Integration"
+msgstr "FluentCRM Integráció"
+
+#: templates/admin/settings.php:59
+msgid "Shortcodes"
+msgstr "Shortcode-ok"
+
+#: templates/admin/settings.php:66
+msgid "Advanced"
+msgstr "Haladó"
+
+#: templates/admin/settings.php:450
+msgid "Available Shortcodes"
+msgstr "Elérhető Shortcode-ok"
+
+#: templates/admin/settings.php:451
+msgid "Copy and paste these shortcodes into your pages or posts to display student data."
+msgstr "Másold és illeszd be ezeket a shortcode-okat az oldalaidba vagy bejegyzéseidbe a tanuló adatok megjelenítéséhez."
+
+#: templates/admin/settings.php:678
+msgid "Copy to clipboard"
+msgstr "Másolás vágólapra"
+
+#: templates/admin/settings.php:76
+msgid "General Settings"
+msgstr "Általános Beállítások"
+
+#: templates/admin/settings.php:77
+msgid "Configure plugin behavior and data management options."
+msgstr "Plugin viselkedés és adatkezelési opciók konfigurálása."
+
+#: templates/admin/settings.php:86
+msgid "Data Management"
+msgstr "Adatkezelés"
+
+#: templates/admin/settings.php:96
+msgid "Important"
+msgstr "Fontos"
+
+#: templates/admin/settings.php:98
+msgid "These settings control what happens to your data when the plugin is uninstalled. Please review carefully."
+msgstr "Ezek a beállítások szabályozzák, hogy mi történik az adataiddal, amikor a plugin eltávolításra kerül. Kérjük, gondosan tekintsd át."
+
+#: templates/admin/settings.php:117
+msgid "Delete all data when plugin is uninstalled"
+msgstr "Minden adat törlése a plugin eltávolításakor"
+
+#: templates/admin/settings.php:120
+msgid "When checked, all student data, database tables, and settings will be permanently deleted when the plugin is uninstalled. When unchecked, your data will be preserved for future use."
+msgstr "Ha be van jelölve, minden tanuló adat, adatbázis tábla és beállítás véglegesen törlésre kerül a plugin eltávolításakor. Ha nincs bejelölve, az adatok megőrzésre kerülnek jövőbeli használatra."
+
+#: templates/admin/settings.php:133
+msgid "Warning"
+msgstr "Figyelmeztetés"
+
+#: templates/admin/settings.php:135
+msgid "If you check this option and uninstall the plugin, ALL student data will be permanently deleted and cannot be recovered. This includes:"
+msgstr "Ha bejelölöd ezt az opciót és eltávolítod a plugint, MINDEN tanuló adat véglegesen törlésre kerül és nem állítható vissza. Ez tartalmazza:"
+
+#: templates/admin/settings.php:137
+msgid "All student records"
+msgstr "Minden tanuló rekord"
+
+#: templates/admin/settings.php:138
+msgid "Hours, exams, and seminar data"
+msgstr "Órák, vizsgák és szeminárium adatok"
+
+#: templates/admin/settings.php:139
+msgid "Audit logs and history"
+msgstr "Audit naplók és előzmények"
+
+#: templates/admin/settings.php:140
+msgid "Plugin settings and configurations"
+msgstr "Plugin beállítások és konfigurációk"
+
+#: templates/admin/settings.php:141
+msgid "FluentCRM integration data"
+msgstr "FluentCRM integráció adatok"
+
+#: templates/admin/settings.php:151
+msgid "Automatic Student Creation"
+msgstr "Automatikus Tanuló Létrehozás"
+
+#: templates/admin/settings.php:152
+msgid "Automatically create student records when new WordPress users are registered with specific roles."
+msgstr "Automatikusan tanuló rekordok létrehozása, amikor új WordPress felhasználók regisztrálnak meghatározott szerepkörökkel."
+
+#: templates/admin/settings.php:168
+msgid "Enable automatic student creation"
+msgstr "Automatikus tanuló létrehozás engedélyezése"
+
+#: templates/admin/settings.php:171
+msgid "When enabled, student records will be automatically created for new WordPress users with the selected roles."
+msgstr "Ha engedélyezve van, tanuló rekordok automatikusan létrejönnek az új WordPress felhasználók számára a kiválasztott szerepkörökkel."
+
+#: templates/admin/settings.php:177
+msgid "Select roles for automatic student creation:"
+msgstr "Válaszd ki a szerepköröket az automatikus tanuló létrehozáshoz:"
+
+#: templates/admin/settings.php:200
+msgid "Select which user roles should automatically get student records created. Common choices are \"Student\" or \"Subscriber\"."
+msgstr "Válaszd ki, hogy mely felhasználói szerepkörök kapjanak automatikusan tanuló rekordokat. Gyakori választások a \"Student\" vagy \"Subscriber\"."
+
+#: templates/admin/settings.php:213
+msgid "How it works"
+msgstr "Hogyan működik"
+
+#: templates/admin/settings.php:215
+msgid "When a new WordPress user is registered with one of the selected roles, a student record will be automatically created with:"
+msgstr "Amikor egy új WordPress felhasználó regisztrál a kiválasztott szerepkörök egyikével, automatikusan létrejön egy tanuló rekord a következőkkel:"
+
+#: templates/admin/settings.php:217
+msgid "User ID linked to the WordPress user"
+msgstr "Felhasználó ID összekapcsolva a WordPress felhasználóval"
+
+#: templates/admin/settings.php:218
+msgid "Status set to \"Active\""
+msgstr "Státusz beállítva \"Aktív\"-ra"
+
+#: templates/admin/settings.php:219
+msgid "Empty internal code (can be filled later)"
+msgstr "Üres belső kód (később kitölthető)"
+
+#: templates/admin/settings.php:220
+msgid "Audit log entry for tracking"
+msgstr "Audit napló bejegyzés a nyomon követéshez"
+
+#: templates/admin/settings.php:235
+msgid "Save Settings"
+msgstr "Beállítások Mentése"
+
+#: templates/admin/settings.php:246
+msgid "Configure FluentCRM integration features and automation settings."
+msgstr "FluentCRM integrációs funkciók és automatizálási beállítások konfigurálása."
+
+#: templates/admin/settings.php:260
+msgid "FluentCRM Plugin Required"
+msgstr "FluentCRM Plugin Szükséges"
+
+#: templates/admin/settings.php:262
+msgid "FluentCRM plugin is not installed or activated. Please install and activate FluentCRM to use these integration features."
+msgstr "A FluentCRM plugin nincs telepítve vagy aktiválva. Kérjük, telepítsd és aktiváld a FluentCRM-et ezen integrációs funkciók használatához."
+
+#: templates/admin/settings.php:265
+msgid "Install FluentCRM"
+msgstr "FluentCRM Telepítése"
+
+#: templates/admin/settings.php:297
+msgid "Master switch to enable or disable all FluentCRM integration features."
+msgstr "Főkapcsoló az összes FluentCRM integrációs funkció engedélyezéséhez vagy letiltásához."
+
+#: templates/admin/settings.php:306
+msgid "Profile Section"
+msgstr "Profil Szekció"
+
+#: templates/admin/settings.php:321
+msgid "Show Student Activities in Contact Profile"
+msgstr "Tanuló Tevékenységek Megjelenítése a Kapcsolat Profilban"
+
+#: templates/admin/settings.php:324
+msgid "Displays student statistics and recent activities in FluentCRM contact profiles."
+msgstr "Tanuló statisztikák és legújabb tevékenységek megjelenítése a FluentCRM kapcsolat profilokban."
+
+#: templates/admin/settings.php:332
+msgid "Automatic Notes"
+msgstr "Automatikus Jegyzétek"
+
+#: templates/admin/settings.php:347
+msgid "Create Notes for Student Activities"
+msgstr "Jegyzétek Létrehozása Tanuló Tevékenységekhez"
+
+#: templates/admin/settings.php:350
+msgid "Automatically creates notes in FluentCRM when hours, exams, or seminars are added."
+msgstr "Automatikusan jegyzéteket hoz létre a FluentCRM-ben, amikor órák, vizsgák vagy szemináriumok kerülnek hozzáadásra."
+
+#: templates/admin/settings.php:358
+msgid "Activity Timeline"
+msgstr "Tevékenység Idővonal"
+
+#: templates/admin/settings.php:373
+msgid "Track Student Lifecycle in Timeline"
+msgstr "Tanuló Életciklus Követése az Idővonalon"
+
+#: templates/admin/settings.php:376
+msgid "Creates timeline entries for student creation, updates, and status changes."
+msgstr "Idővonal bejegyzéseket hoz létre tanuló létrehozásához, frissítésekhez és státusz változásokhoz."
+
+#: templates/admin/settings.php:384
+msgid "Automation Triggers"
+msgstr "Automatizálási Triggerek"
+
+#: templates/admin/settings.php:399
+msgid "Enable Custom Automation Triggers"
+msgstr "Egyéni Automatizálási Triggerek Engedélyezése"
+
+#: templates/admin/settings.php:402
+msgid "Provides custom triggers for FluentCRM automations (status changes, excellent results, etc.)."
+msgstr "Egyéni triggereket biztosít FluentCRM automatizálásokhoz (státusz változások, kiváló eredmények, stb.)."
+
+#: templates/admin/settings.php:417
+msgid "Integration Features"
+msgstr "Integrációs Funkciók"
+
+#: templates/admin/settings.php:420
+msgid "📊 Student statistics and activity overview in contact profiles"
+msgstr "📊 Tanuló statisztikák és tevékenység áttekintés a kapcsolat profilokban"
+
+#: templates/admin/settings.php:421
+msgid "📝 Automatic notes for hours, exams, and seminars with emoji formatting"
+msgstr "📝 Automatikus jegyzétek órákhoz, vizsgákhoz és szemináriumokhoz emoji formázással"
+
+#: templates/admin/settings.php:422
+msgid "📈 Activity timeline tracking for student lifecycle events"
+msgstr "📈 Tevékenység idővonal követés tanuló életciklus eseményekhez"
+
+#: templates/admin/settings.php:423
+msgid "🏷️ Automatic tag management based on student status"
+msgstr "🏷️ Automatikus címke kezelés tanuló státusz alapján"
+
+#: templates/admin/settings.php:424
+msgid "⚡ Custom automation triggers for excellent results and status changes"
+msgstr "⚡ Egyéni automatizálási triggerek kiváló eredményekhez és státusz változásokhoz"
+
+#: templates/admin/settings.php:710
+msgid "Advanced configuration options and exam type management."
+msgstr "Haladó konfigurációs opciók és vizsga típus kezelés."
+
+#: templates/admin/settings.php:716
+msgid "Exam Types Management"
+msgstr "Vizsga Típusok Kezelése"
+
+#: templates/admin/settings.php:717
+msgid "Manage the available exam types that can be selected when adding or editing exams."
+msgstr "A rendelkezésre álló vizsga típusok kezelése, amelyek kiválaszthatók vizsgák hozzáadásakor vagy szerkesztésekor."
+
+#: templates/admin/settings.php:721
+msgid "Current Exam Types"
+msgstr "Jelenlegi Vizsga Típusok"
+
+#: templates/admin/settings.php:726
+msgid "Add Type"
+msgstr "Típus Hozzáadása"
+
+#: templates/admin/settings.php:741
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#: templates/admin/settings.php:744
+msgid "Delete"
+msgstr "Törlés"
+
+#: templates/admin/settings.php:766
+msgid "Data Backup Recommendation"
+msgstr "Adat Biztonsági Másolat Ajánlás"
+
+#: templates/admin/settings.php:768
+msgid "Before uninstalling the plugin, we recommend creating a backup of your student data. You can export reports or use your hosting provider's database backup tools to preserve your information."
+msgstr "A plugin eltávolítása előtt ajánljuk, hogy készíts biztonsági másolatot a tanuló adataidról. Exportálhatsz jelentéseket vagy használhatod a tárhelyszolgáltatód adatbázis biztonsági másolat eszközeit az információid megőrzésére."
+
+#: templates/admin/settings.php:780
+msgid "Add Exam Type"
+msgstr "Vizsga Típus Hozzáadása"
+
+#: templates/admin/settings.php:785
+msgid "Type Name"
+msgstr "Típus Neve"
+
+#: templates/admin/settings.php:791
+msgid "Cancel"
+msgstr "Mégse"
+
+#: templates/admin/settings.php:794
+msgid "Save"
+msgstr "Mentés"
+
+#: templates/admin/students-list.php:84
+msgid "Previous"
+msgstr "Előző"
+
+#: templates/admin/students-list.php:85
+msgid "Next"
+msgstr "Következő"
+
+#: templates/admin/student-form.php:325
+msgid "Network error occurred. Please try again."
+msgstr "Hálózati hiba történt. Kérjük, próbáld újra."
+
+#: includes/class-admin.php:1651
+msgid "Exam type name is required."
+msgstr "A vizsga típus neve kötelező."
+
+#: includes/class-admin.php:1667
+msgid "Exam type updated successfully."
+msgstr "Vizsga típus sikeresen frissítve."
+
+#: includes/class-admin.php:1668
+msgid "Exam type created successfully."
+msgstr "Vizsga típus sikeresen létrehozva."
+
+#: includes/class-admin.php:1688
+msgid "Invalid exam type ID."
+msgstr "Érvénytelen vizsga típus azonosító."
+
+#: includes/class-admin.php:1695
+msgid "Exam type deleted successfully."
+msgstr "Vizsga típus sikeresen törölve."
+
+#: includes/class-admin.php:1644
+msgid "You must be logged in to perform this action."
+msgstr "Be kell jelentkezned a művelet végrehajtásához."
+
+#: includes/class-admin.php:1650
+msgid "Security check failed. Please refresh the page and try again."
+msgstr "Biztonsági ellenőrzés sikertelen. Kérjük, frissítsd az oldalt és próbáld újra."
+
+#: includes/class-admin.php:1663
+msgid "Insufficient permissions. You need either \"manage_options\" or \"manage_students\" capability. Current user: %s, manage_options: %s, manage_students: %s"
+msgstr "Elégtelen jogosultságok. \"manage_options\" vagy \"manage_students\" képességre van szükséged. Jelenlegi felhasználó: %s, manage_options: %s, manage_students: %s"
+
+#: includes/class-admin.php:1722
+msgid "Insufficient permissions for delete. You need either \"manage_options\" or \"manage_students\" capability. Current user: %s, manage_options: %s, manage_students: %s"
+msgstr "Elégtelen jogosultságok a törléshez. \"manage_options\" vagy \"manage_students\" képességre van szükséged. Jelenlegi felhasználó: %s, manage_options: %s, manage_students: %s"
+
+#: templates/admin/settings.php:944
+msgid "Security token not found. Please refresh the page and try again."
+msgstr "Biztonsági token nem található. Kérjük, frissítsd az oldalt és próbáld újra."
+
+
+#: includes/class-shortcodes.php:1828
+msgid "Available Documents"
+msgstr "Elérhető Dokumentumok"
+
+#: includes/class-shortcodes.php:314
+msgid "Birth Place:"
+msgstr "Születési Hely:"
+
+#: includes/class-shortcodes.php:464
+#: includes/class-shortcodes.php:705
+#: includes/class-shortcodes.php:857
+#: includes/class-shortcodes.php:1003
+msgid "Internal Code:"
+msgstr "Oktatási azonosító:"
+
+#: includes/class-shortcodes.php:1018
+msgid "Course"
+msgstr "Kurzus"
+
+#: includes/class-shortcodes.php:1019
+msgid "Total Amount"
+msgstr "Teljes Összeg"
+
+#: includes/class-shortcodes.php:1020
+msgid "Paid Amount"
+msgstr "Befizetett Összeg"
+
+#: includes/class-shortcodes.php:1021
+msgid "Due Amount"
+msgstr "Tartozás"
+
+#: includes/class-shortcodes.php:1022
+msgid "Status"
+msgstr "Státusz"
+
+#: includes/class-shortcodes.php:1095
+msgid "Number of tuition fee records"
+msgstr "Tandíj tételek száma"
+
+#: includes/class-shortcodes.php:1109
+msgid "Total tuition fees charged"
+msgstr "Összes felszámított tandíj"
+
+#: includes/class-shortcodes.php:1123
+msgid "Total amount paid so far"
+msgstr "Eddig befizetett összeg"
+
+#: includes/class-shortcodes.php:1137
+msgid "Outstanding balance to be paid"
+msgstr "Fennálló tartozás"
+
+#: includes/class-shortcodes.php:872
+msgid "Name"
+msgstr "Név"
+
+#: includes/class-shortcodes.php:873
+msgid "Hours"
+msgstr "Órák"
+
+#: includes/class-shortcodes.php:874
+msgid "Certificate"
+msgstr "Tanúsítvány"
+
+#: includes/class-shortcodes.php:875
+msgid "Participated"
+msgstr "Teljesített"
+
+#: includes/class-shortcodes.php:923
+msgid "Total Seminars"
+msgstr "Összes Szeminárium"
+
+#: includes/class-shortcodes.php:927
+msgid "Participated"
+msgstr "Teljesítette"
+
+#: includes/class-shortcodes.php:931
+msgid "Total Hours"
+msgstr "Összes Óra"
+
+#: includes/class-shortcodes.php:935
+msgid "Certificates"
+msgstr "Tanúsítványok"
+
+#: includes/class-shortcodes.php:895
+#: includes/class-shortcodes.php:902
+msgid "Yes"
+msgstr "Igen"
+
+#: includes/class-shortcodes.php:897
+#: includes/class-shortcodes.php:904
+msgid "No"
+msgstr "Nem"
+
+#: includes/class-shortcodes.php:712
+msgid "No exam results recorded yet."
+msgstr "Még nincsenek vizsga eredmények rögzítve."
+
+#: templates/admin/student-view.php:608
+#: templates/admin/student-view.php:673
+#: templates/admin/student-view.php:738
+#: templates/admin/student-view.php:790
+#: templates/admin/settings.php:765
+msgid "Save"
+msgstr "Mentés"
+
+#: templates/admin/student-view.php:837
+#: templates/admin/student-view.php:937
+#: templates/admin/student-view.php:1037
+#: templates/admin/student-view.php:1133
+msgid "Saving..."
+msgstr "Mentés..."
+
+#: includes/class-shortcodes.php:1017
+msgid "No tuition fees recorded yet."
+msgstr "Még nincsenek tandíjak rögzítve."
+
+#: includes/class-shortcodes.php:1059
+msgid "Paid"
+msgstr "Fizetve"
+
+#: includes/class-shortcodes.php:1061
+msgid "Partial"
+msgstr "Részben fizetve"
+
+#: includes/class-shortcodes.php:1063
+msgid "Unpaid"
+msgstr "Fizetetlen"
+
+#: includes/class-shortcodes.php:725
+msgid "Exam Type"
+msgstr "Vizsga Típus"
+
+#: includes/class-shortcodes.php:726
+msgid "Score"
+msgstr "Pontszám"
+
+#: includes/class-shortcodes.php:727
+msgid "Percentage"
+msgstr "Százalék"
+
+#: includes/class-shortcodes.php:754
+#: includes/class-shortcodes.php:760
+msgid "Passed"
+msgstr "Sikeres"
+
+#: includes/class-shortcodes.php:756
+#: includes/class-shortcodes.php:762
+msgid "Failed"
+msgstr "Sikertelen"
+
+#: templates/admin/student-form.php:249
+msgid "Update Student"
+msgstr "Tanuló Frissítése"
+
+#: templates/admin/student-form.php:249
+msgid "Add Student"
+msgstr "Tanuló Hozzáadása"
+
+#: templates/admin/student-view.php:31
+msgid "Edit Student"
+msgstr "Tanuló Szerkesztése"
+
+#: templates/admin/student-view.php:140
+msgid "Add Hours"
+msgstr "Órák Hozzáadása"
+
+#: templates/admin/student-view.php:245
+msgid "Add Exam"
+msgstr "Vizsga Hozzáadása"
+
+#: templates/admin/student-view.php:330
+msgid "Add Seminar"
+msgstr "Szeminárium Hozzáadása"
+
+#: templates/admin/student-view.php:445
+msgid "Add Tuition Fee"
+msgstr "Tanítási Díj Hozzáadása"
+
+#: templates/admin/student-view.php:216
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#: templates/admin/student-view.php:220
+msgid "Delete"
+msgstr "Törlés"
+
+#: templates/admin/student-view.php:100
+msgid "WP User ID"
+msgstr "WP Felhasználó ID"
+
+#: templates/admin/student-view.php:106
+msgid "FluentCRM ID"
+msgstr "FluentCRM ID"
+
+#: templates/admin/student-view.php:111
+msgid "Created"
+msgstr "Létrehozva"
+
+#: templates/admin/student-view.php:185
+msgid "Actions"
+msgstr "Műveletek"
+
+#: templates/admin/students-list.php:114
+msgid "Last Updated"
+msgstr "Utolsó Frissítés"
+
+#: templates/admin/students-list.php:194
+msgid "View"
+msgstr "Megtekintés"
+
+#: templates/admin/students-list.php:202
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#: templates/admin/students-list.php:211
+msgid "Delete"
+msgstr "Törlés"
+
+#: templates/admin/student-view.php:815
+msgid "Edit Hours"
+msgstr "Órák Szerkesztése"
+
+#: templates/admin/student-view.php:911
+msgid "Edit Exam"
+msgstr "Vizsga Szerkesztése"
+
+#: includes/class-shortcodes.php:1220
+msgid "Password must contain at least 8 characters with uppercase, lowercase and numbers"
+msgstr "A jelszónak legalább 8 karaktert kell tartalmaznia nagy- és kisbetűkkel, valamint számokkal"
+
+#: includes/class-shortcodes.php:1229
+#: includes/class-shortcodes.php:1239
+msgid "Passwords do not match"
+msgstr "A jelszavak nem egyeznek"
+
+#: includes/class-shortcodes.php:139
+msgid "Student Information"
+msgstr "Tanuló Információk"
+
+#: includes/class-shortcodes.php:146
+msgid "Personal Details"
+msgstr "Személyes Adatok"
+
+#: includes/class-shortcodes.php:150
+msgid "Name:"
+msgstr "Név:"
+
+#: includes/class-shortcodes.php:163
+msgid "Internal Code:"
+msgstr "Oktatási azonosító
+
+#: includes/class-shortcodes.php:168
+msgid "Email:"
+msgstr "E-mail:"
+
+#: includes/class-shortcodes.php:181
+msgid "Birth Name:"
+msgstr "Születési Név:"
+
+#: includes/class-shortcodes.php:186
+msgid "Mother Name:"
+msgstr "Anyja Neve:"
+
+#: includes/class-shortcodes.php:191
+msgid "Phone:"
+msgstr "Telefon:"
+
+#: includes/class-shortcodes.php:196
+msgid "Birth Date:"
+msgstr "Születési Dátum:"
+
+#: includes/class-shortcodes.php:204
+msgid "Academic Status"
+msgstr "Tanulmányi Státusz"
+
+#: includes/class-shortcodes.php:208
+msgid "Status:"
+msgstr "Státusz:"
+
+#: includes/class-shortcodes.php:221
+msgid "Address:"
+msgstr "Cím:"
+
+#: includes/class-shortcodes.php:226
+msgid "City:"
+msgstr "Város:"
+
+#: includes/class-shortcodes.php:231
+msgid "Postal Code:"
+msgstr "Irányítószám:"
+
+#: includes/class-shortcodes.php:236
+msgid "Country:"
+msgstr "Ország:"
+
+#: includes/class-shortcodes.php:245
+msgid "Notes"
+msgstr "Megjegyzések"
+
+#: includes/class-shortcodes.php:254
+msgid "Created:"
+msgstr "Létrehozva:"
+
+#: includes/class-shortcodes.php:255
+msgid "Last Updated:"
+msgstr "Utoljára Frissítve:"
+
+#: templates/admin/students-list.php:18
+msgid "All Statuses"
+msgstr "Minden Státusz"
+
+#: templates/admin/students-list.php:19
+msgid "Active"
+msgstr "Aktív"
+
+#: templates/admin/students-list.php:20
+msgid "Archived"
+msgstr "Archivált"
+
+#: templates/admin/students-list.php:21
+msgid "Suspended"
+msgstr "Felfüggesztett"
+
+#: templates/admin/student-form.php:12
+msgid "Edit Student"
+msgstr "Tanuló Szerkesztése"
+
+#: templates/admin/student-form.php:12
+msgid "Add New Student"
+msgstr "Új Tanuló Hozzáadása"
+
+#: templates/admin/student-form.php:22
+msgid "WordPress User"
+msgstr "WordPress Felhasználó"
+
+#: templates/admin/student-form.php:35
+msgid "FluentCRM Contact"
+msgstr "FluentCRM Kontakt"
+
+#: templates/admin/student-form.php:48
+msgid "Internal Code"
+msgstr "Belső Kód"
+
+#: templates/admin/student-form.php:55
+msgid "Status"
+msgstr "Státusz"
+
+#: templates/admin/import.php:8
+msgid "CSV Import"
+msgstr "CSV Importálás"
+
+#: templates/admin/import.php:18
+msgid "Import Type"
+msgstr "Importálás Típusa"
+
+#: templates/admin/import.php:22
+msgid "Select import type..."
+msgstr "Válassza ki az importálás típusát..."
+
+#: templates/admin/import.php:23
+msgid "Hours"
+msgstr "Órák"
+
+#: templates/admin/import.php:24
+msgid "Exams"
+msgstr "Vizsgák"
+
+#: templates/admin/import.php:25
+msgid "Seminars"
+msgstr "Szemináriumok"
+
+#: templates/admin/reports.php:8
+msgid "Generate Report"
+msgstr "Jelentés Generálása"
+
+#: templates/admin/reports.php:16
+msgid "Report Type"
+msgstr "Jelentés Típusa"
+
+#: templates/admin/reports.php:20
+msgid "Student Summary"
+msgstr "Tanuló Összesítő"
+
+#: templates/admin/reports.php:21
+msgid "Hours Report"
+msgstr "Órák Jelentése"
+
+#: templates/admin/reports.php:22
+msgid "Exam Results"
+msgstr "Vizsga Eredmények"
+
+#: templates/admin/reports.php:23
+msgid "Seminar Attendance"
+msgstr "Szeminárium Részvétel"
+
+#: includes/class-fluentcrm-profile-integration.php:35
+msgid "Student Activities"
+msgstr "Tanuló Tevékenységek"
+
+#: includes/class-fluentcrm-profile-integration.php:43
+msgid "No student record found for this contact."
+msgstr "Nem található tanuló rekord ehhez a kontakthoz."
+
+#: includes/class-shortcodes.php:983
+msgid "Already Registered"
+msgstr "Már Regisztrált"
+
+#: includes/class-courses.php:140
+msgid "records"
+msgstr "rekord"
+
+msgid "Registration Not Available"
+msgstr "Regisztráció Nem Elérhető"
+
+#: includes/class-shortcodes.php:984
+msgid "You are already registered and logged in."
+msgstr "Már regisztrált és be van jelentkezve."
+
+#: includes/class-shortcodes.php:995
+msgid "Student Registration"
+msgstr "Tanuló Regisztráció"
+
+#: includes/class-shortcodes.php:996
+msgid "Create your student account to access learning materials and track your progress."
+msgstr "Hozza létre tanuló fiókját a tananyagok eléréséhez és haladásának nyomon követéséhez."
+
+#: includes/class-shortcodes.php:1014
+msgid "Enter your first name"
+msgstr "Adja meg keresztnevét"
+
+#: includes/class-shortcodes.php:1025
+msgid "Enter your last name"
+msgstr "Adja meg vezetéknevét"
+
+#: includes/class-shortcodes.php:1031
+msgid "Birth Name"
+msgstr "Születési Név"
+
+#: includes/class-shortcodes.php:1035
+msgid "Enter birth name if different"
+msgstr "Adja meg születési nevét, ha eltér"
+
+#: includes/class-shortcodes.php:1041
+msgid "Mother Name"
+msgstr "Anyja Neve"
+
+#: includes/class-shortcodes.php:1046
+msgid "Enter your mother's name"
+msgstr "Adja meg anyja nevét"
+
+#: includes/class-shortcodes.php:1052
+msgid "Pass Rate"
+msgstr "Átmenési Arány"
+
+#: includes/class-shortcodes.php:802
+msgid "Total Exams"
+msgstr "Összes Vizsga"
+
+#: includes/class-shortcodes.php:806
+msgid "Passed Exams"
+msgstr "Sikeres Vizsgák"
+
+#: includes/class-shortcodes.php:810
+msgid "Average Score"
+msgstr "Átlagos Pontszám"
+
+#: includes/class-shortcodes.php:1060
+msgid "Phone Number"
+msgstr "Telefonszám"
+
+#: includes/class-shortcodes.php:1065
+msgid "Enter your phone number"
+msgstr "Adja meg telefonszámát"
+
+#: includes/class-shortcodes.php:1072
+msgid "Address Information"
+msgstr "Cím Információk"
+
+#: includes/class-shortcodes.php:1078
+msgid "Address"
+msgstr "Cím"
+
+#: includes/class-shortcodes.php:1083
+msgid "Enter your full address"
+msgstr "Adja meg teljes címét"
+
+#: includes/class-shortcodes.php:1094
+msgid "Enter your city"
+msgstr "Adja meg városát"
+
+#: includes/class-shortcodes.php:1100
+msgid "Postal Code"
+msgstr "Irányítószám"
+
+#: includes/class-shortcodes.php:1105
+msgid "Enter postal code"
+msgstr "Adja meg irányítószámát"
+
+#: includes/class-shortcodes.php:1116
+msgid "Enter your country"
+msgstr "Adja meg országát"
+
+#: includes/class-shortcodes.php:1122
+msgid "Account Information"
+msgstr "Fiók Információk"
+
+#: includes/class-shortcodes.php:1128
+msgid "Email Address"
+msgstr "E-mail Cím"
+
+#: includes/class-shortcodes.php:1133
+msgid "Enter your email address"
+msgstr "Adja meg e-mail címét"
+
+#: includes/class-shortcodes.php:1139
+msgid "Username"
+msgstr "Felhasználónév"
+
+#: includes/class-shortcodes.php:1144
+msgid "Choose a username"
+msgstr "Válasszon felhasználónevet"
+
+#: includes/class-shortcodes.php:1150
+msgid "Password"
+msgstr "Jelszó"
+
+#: includes/class-shortcodes.php:1155
+msgid "Enter password (min. 8 characters)"
+msgstr "Adja meg jelszavát (min. 8 karakter)"
+
+#: includes/class-shortcodes.php:1156
+msgid "Must contain at least 8 characters with uppercase, lowercase and numbers"
+msgstr "Legalább 8 karaktert kell tartalmaznia nagy- és kisbetűkkel, valamint számokkal"
+
+#: includes/class-shortcodes.php:1162
+msgid "Confirm Password"
+msgstr "Jelszó Megerősítése"
+
+#: includes/class-shortcodes.php:1167
+msgid "Confirm your password"
+msgstr "Erősítse meg jelszavát"
+
+#: includes/class-shortcodes.php:1173
+msgid "Terms and Privacy"
+msgstr "Feltételek és Adatvédelem"
+
+#: includes/class-shortcodes.php:1181
+msgid "I accept the"
+msgstr "Elfogadom a"
+
+#: includes/class-shortcodes.php:1182
+msgid "Terms and Conditions"
+msgstr "Általános Szerződési Feltételeket"
+
+#: includes/class-shortcodes.php:1193
+msgid "Privacy Policy"
+msgstr "Adatvédelmi Szabályzatot"
+
+#: includes/class-shortcodes.php:1215
+msgid "Register as Student"
+msgstr "Regisztráció Tanulóként"
+
+msgid "Student registration is currently disabled. Please contact the administrator."
+msgstr "A tanuló regisztráció jelenleg le van tiltva. Kérjük, lépjen kapcsolatba az adminisztrátorral."
+
+#: includes/class-shortcodes.php:1255
+msgid "Security Error"
+msgstr "Biztonsági Hiba"
+
+#: includes/class-shortcodes.php:1256
+msgid "Invalid security token. Please try again."
+msgstr "Érvénytelen biztonsági token. Kérjük, próbálja újra."
+
+#: includes/class-shortcodes.php:1267
+msgid "Field %s is required."
+msgstr "A %s mező kitöltése kötelező."
+
+#: includes/class-shortcodes.php:1273
+msgid "You must accept the Terms and Conditions."
+msgstr "El kell fogadnia az Általános Szerződési Feltételeket."
+
+#: includes/class-shortcodes.php:1277
+msgid "You must accept the Privacy Policy."
+msgstr "El kell fogadnia az Adatvédelmi Szabályzatot."
+
+#: includes/class-shortcodes.php:1283
+msgid "Please enter a valid email address."
+msgstr "Kérjük, adjon meg érvényes e-mail címet."
+
+#: includes/class-shortcodes.php:1288
+msgid "This email address is already registered."
+msgstr "Ez az e-mail cím már regisztrálva van."
+
+#: includes/class-shortcodes.php:1294
+msgid "This username is already taken."
+msgstr "Ez a felhasználónév már foglalt."
+
+#: includes/class-shortcodes.php:1302
+msgid "Password must be at least 8 characters long."
+msgstr "A jelszónak legalább 8 karakter hosszúnak kell lennie."
+
+#: includes/class-shortcodes.php:1306
+msgid "Password must contain at least one uppercase letter, one lowercase letter, and one number."
+msgstr "A jelszónak tartalmaznia kell legalább egy nagybetűt, egy kisbetűt és egy számot."
+
+#: includes/class-shortcodes.php:1310
+msgid "Passwords do not match."
+msgstr "A jelszavak nem egyeznek."
+
+#: includes/class-shortcodes.php:1316
+msgid "Registration Failed"
+msgstr "Regisztráció Sikertelen"
+
+#: includes/class-shortcodes.php:1340
+msgid "Failed to create student record. Please try again."
+msgstr "Nem sikerült létrehozni a tanuló rekordot. Kérjük, próbálja újra."
+
+#: includes/class-shortcodes.php:1407
+msgid "Registration Successful!"
+msgstr "Regisztráció Sikeres!"
+
+#: includes/class-shortcodes.php:1408
+msgid "Welcome! Your student account has been created and you are now logged in."
+msgstr "Üdvözöljük! Tanuló fiókja létrejött és most be van jelentkezve."
+
+#: includes/class-fluentcrm-profile-integration.php:47
+msgid "Student Learning Activities"
+msgstr "Tanuló Tanulási Tevékenységek"
+
+#: includes/class-fluentcrm-profile-integration.php:65
+msgid "Total Hours"
+msgstr "Összes Óra"
+
+#: includes/class-fluentcrm-profile-integration.php:70
+msgid "Exams"
+msgstr "Vizsgák"
+
+#: includes/class-fluentcrm-profile-integration.php:75
+msgid "Seminars"
+msgstr "Szemináriumok"
+
+#: includes/class-fluentcrm-profile-integration.php:84
+msgid "Recent Activities"
+msgstr "Legutóbbi Tevékenységek"
+
+#: includes/class-fluentcrm-profile-integration.php:100
+msgid "View All Activities"
+msgstr "Összes Tevékenység Megtekintése"
+
+#: includes/class-fluentcrm-profile-integration.php:137
+msgid "Learning Hours Added"
+msgstr "Tanulási Órák Hozzáadva"
+
+#: includes/class-fluentcrm-profile-integration.php:139
+msgid "Semester: %s, Total: %s hours"
+msgstr "Félév: %s, Összesen: %s óra"
+
+#: includes/class-fluentcrm-profile-integration.php:158
+msgid "Exam Result"
+msgstr "Vizsga Eredmény"
+
+#: includes/class-fluentcrm-profile-integration.php:160
+msgid "Subject: %s, Result: %s%% (%s)"
+msgstr "Tantárgy: %s, Eredmény: %s%% (%s)"
+
+#: includes/class-fluentcrm-profile-integration.php:180
+msgid "Seminar Participation"
+msgstr "Szeminárium Részvétel"
+
+#: includes/class-fluentcrm-profile-integration.php:182
+msgid "Name: %s, Hours: %s, Participated: %s"
+msgstr "Név: %s, Órák: %s, Teljesítette: %s"
+
+#: includes/class-fluentcrm-profile-integration.php:186
+msgid "Yes"
+msgstr "Igen"
+
+#: includes/class-fluentcrm-profile-integration.php:186
+msgid "No"
+msgstr "Nem"
+
+#: includes/class-fluentcrm-notes.php:65
+msgid "Learning Hours Added"
+msgstr "Tanulási Órák Hozzáadva"
+
+#: includes/class-fluentcrm-notes.php:70
+msgid "Semester"
+msgstr "Félév"
+
+#: includes/class-fluentcrm-notes.php:73
+msgid "Absence"
+msgstr "Hiányzás"
+
+#: includes/class-fluentcrm-notes.php:75
+msgid "days"
+msgstr "nap"
+
+#: includes/class-fluentcrm-notes.php:77
+msgid "Practice"
+msgstr "Gyakorlat"
+
+#: includes/class-fluentcrm-notes.php:79
+msgid "minutes"
+msgstr "perc"
+
+#: includes/class-fluentcrm-notes.php:81
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-fluentcrm-notes.php:87
+msgid "Exam Result"
+msgstr "Vizsga Eredmény"
+
+#: includes/class-fluentcrm-notes.php:92
+msgid "Subject"
+msgstr "Tantárgy"
+
+#: includes/class-fluentcrm-notes.php:95
+msgid "Type"
+msgstr "Típus"
+
+#: includes/class-fluentcrm-notes.php:98
+msgid "Result"
+msgstr "Eredmény"
+
+#: includes/class-fluentcrm-notes.php:102
+msgid "Score"
+msgstr "Pontszám"
+
+#: includes/class-fluentcrm-notes.php:116
+msgid "Seminar Participation"
+msgstr "Szeminárium Részvétel"
+
+#: includes/class-fluentcrm-notes.php:122
+msgid "Name"
+msgstr "Név"
+
+#: includes/class-fluentcrm-notes.php:125
+msgid "Hours"
+msgstr "Órák"
+
+#: includes/class-fluentcrm-notes.php:128
+msgid "Participated"
+msgstr "Teljesítette"
+
+#: includes/class-fluentcrm-notes.php:131
+msgid "Certificate"
+msgstr "Tanúsítvány"
+
+#: includes/class-fluentcrm-hooks.php:62
+msgid "Student Profile Created"
+msgstr "Tanuló Profil Létrehozva"
+
+#: includes/class-fluentcrm-hooks.php:65
+msgid "Student profile created with internal code: %s"
+msgstr "Tanuló profil létrehozva belső kóddal: %s"
+
+#: includes/class-fluentcrm-hooks.php:82
+msgid "Status changed from %s to %s"
+msgstr "Státusz megváltozott %s-ról %s-ra"
+
+#: includes/class-fluentcrm-hooks.php:90
+msgid "Internal code changed from %s to %s"
+msgstr "Belső kód megváltozott %s-ról %s-ra"
+
+#: includes/class-fluentcrm-hooks.php:98
+msgid "Student Profile Updated"
+msgstr "Tanuló Profil Frissítve"
+
+#: includes/class-fluentcrm-hooks.php:112
+msgid "Student Status Changed"
+msgstr "Tanuló Státusz Megváltozott"
+
+#: includes/class-fluentcrm-hooks.php:130
+msgid "Added %s hours for semester %s"
+msgstr "%s óra hozzáadva a %s félévhez"
+
+#: includes/class-fluentcrm-hooks.php:142
+msgid "Exam Result Added"
+msgstr "Vizsga Eredmény Hozzáadva"
+
+#: includes/class-fluentcrm-hooks.php:145
+msgid "Exam: %s - Result: %s%% (%s)"
+msgstr "Vizsga: %s - Eredmény: %s%% (%s)"
+
+#: includes/class-fluentcrm-hooks.php:166
+msgid "Seminar: %s - Participated: %s"
+msgstr "Szeminárium: %s - Teljesítve: %s"
+
+#: includes/class-fluentcrm-hooks.php:177
+msgid "Student Management"
+msgstr "Tanuló Kezelés"
+
+#: includes/class-fluentcrm-hooks.php:179
+msgid "Triggered when a student status changes"
+msgstr "Aktiválódik, amikor a tanuló státusza megváltozik"
+
+#: includes/class-fluentcrm-hooks.php:184
+msgid "Excellent Exam Result"
+msgstr "Kiváló Vizsga Eredmény"
+
+#: includes/class-fluentcrm-hooks.php:186
+msgid "Triggered when student achieves 90%+ exam result"
+msgstr "Aktiválódik, amikor a tanuló 90%+ vizsga eredményt ér el"
+
+#: includes/class-fluentcrm-hooks.php:193
+msgid "Student Status"
+msgstr "Tanuló Státusz"
+
+#: includes/class-fluentcrm-hooks.php:195
+msgid "Check student current status"
+msgstr "Tanuló jelenlegi státuszának ellenőrzése"
+
+#: includes/class-shortcodes.php:1736
+msgid "Student Manager Shortcodes"
+msgstr "Student Manager Shortcode-ok"
+
+#: includes/class-shortcodes.php:1737
+msgid "Available shortcodes for displaying student data on your website"
+msgstr "Elérhető shortcode-ok a tanuló adatok megjelenítéséhez a weboldalon"
+
+#: includes/class-shortcodes.php:1751
+msgid "Student Data"
+msgstr "Tanuló Adatok"
+
+#: includes/class-shortcodes.php:1753
+msgid "Displays comprehensive student information including personal details and academic status."
+msgstr "Átfogó tanuló információkat jelenít meg, beleértve a személyes adatokat és tanulmányi státuszt."
+
+#: includes/class-shortcodes.php:1758
+msgid "Shows current logged-in user's data"
+msgstr "A jelenleg bejelentkezett felhasználó adatait mutatja"
+
+#: includes/class-shortcodes.php:1762
+msgid "Shows specific student by internal code"
+msgstr "Adott tanulót mutat belső kód alapján"
+
+#: includes/class-shortcodes.php:1766
+msgid "Shows specific student by ID"
+msgstr "Adott tanulót mutat ID alapján"
+
+#: includes/class-shortcodes.php:1779
+msgid "Practice Hours"
+msgstr "Gyakorlati Órák"
+
+#: includes/class-shortcodes.php:1781
+msgid "Displays student practice hours with statistics and absence tracking."
+msgstr "Tanuló gyakorlati óráit jeleníti meg statisztikákkal és hiányzás követéssel."
+
+#: includes/class-shortcodes.php:1786
+msgid "Shows current user's practice hours"
+msgstr "A jelenlegi felhasználó gyakorlati óráit mutatja"
+
+#: includes/class-shortcodes.php:1790
+msgid "Shows specific student's hours"
+msgstr "Adott tanuló óráit mutatja"
+
+#: includes/class-shortcodes.php:1803
+msgid "Exam Results"
+msgstr "Vizsga Eredmények"
+
+#: includes/class-shortcodes.php:1805
+msgid "Shows exam results with scores, percentages, and pass/fail status."
+msgstr "Vizsga eredményeket mutat pontszámokkal, százalékokkal és sikeres/sikertelen státusszal."
+
+#: includes/class-shortcodes.php:1810
+msgid "Shows current user's exam results"
+msgstr "A jelenlegi felhasználó vizsga eredményeit mutatja"
+
+#: includes/class-shortcodes.php:1814
+msgid "Shows specific student's exams"
+msgstr "Adott tanuló vizsgáit mutatja"
+
+#: includes/class-shortcodes.php:1827
+msgid "Seminars"
+msgstr "Szemináriumok"
+
+#: includes/class-shortcodes.php:1829
+msgid "Displays seminar attendance, certificates, and participation status."
+msgstr "Szeminárium részvételt, tanúsítványokat és részvételi státuszt jelenít meg."
+
+#: includes/class-shortcodes.php:1834
+msgid "Shows current user's seminars"
+msgstr "A jelenlegi felhasználó szemináriumait mutatja"
+
+#: includes/class-shortcodes.php:1838
+msgid "Shows specific student's seminars"
+msgstr "Adott tanuló szemináriumait mutatja"
+
+#: includes/class-shortcodes.php:1851
+msgid "Tuition Fees"
+msgstr "Tandíjak"
+
+#: includes/class-shortcodes.php:1853
+msgid "Shows tuition fee records, payment status, and financial summaries."
+msgstr "Tandíj rekordokat, fizetési státuszt és pénzügyi összesítőket mutat."
+
+#: includes/class-shortcodes.php:1858
+msgid "Shows current user's tuition fees"
+msgstr "A jelenlegi felhasználó tandíjait mutatja"
+
+#: includes/class-shortcodes.php:1862
+msgid "Shows specific student's fees"
+msgstr "Adott tanuló díjait mutatja"
+
+#: includes/class-shortcodes.php:1875
+msgid "Documents"
+msgstr "Dokumentumok"
+
+#: includes/class-shortcodes.php:1877
+msgid "Displays documents available for the student's year level with download functionality."
+msgstr "A tanuló évfolyamához elérhető dokumentumokat jeleníti meg letöltési funkcióval."
+
+#: includes/class-shortcodes.php:1882
+msgid "Shows documents for current user's year level"
+msgstr "A jelenlegi felhasználó évfolyamának dokumentumait mutatja"
+
+#: includes/class-shortcodes.php:1891
+msgid "Usage Guidelines"
+msgstr "Használati Útmutató"
+
+#: includes/class-shortcodes.php:1894
+msgid "Authentication"
+msgstr "Hitelesítés"
+
+#: includes/class-shortcodes.php:1896
+msgid "Shortcodes without parameters require user login"
+msgstr "A paraméter nélküli shortcode-ok felhasználói bejelentkezést igényelnek"
+
+#: includes/class-shortcodes.php:1897
+msgid "Shows personalized data for logged-in users"
+msgstr "Személyre szabott adatokat mutat a bejelentkezett felhasználóknak"
+
+#: includes/class-shortcodes.php:1898
+msgid "Displays appropriate messages for non-logged users"
+msgstr "Megfelelő üzeneteket jelenít meg a nem bejelentkezett felhasználóknak"
+
+#: includes/class-shortcodes.php:1902
+msgid "Parameters"
+msgstr "Paraméterek"
+
+#: includes/class-shortcodes.php:1904
+msgid "Student's unique code"
+msgstr "Tanuló egyedi kódja"
+
+#: includes/class-shortcodes.php:1905
+msgid "Student's database ID"
+msgstr "Tanuló adatbázis ID-ja"
+
+#: includes/class-shortcodes.php:1906
+msgid "Parameters override automatic user detection"
+msgstr "A paraméterek felülírják az automatikus felhasználó észlelést"
+
+#: includes/class-shortcodes.php:1910
+msgid "Styling"
+msgstr "Stílus"
+
+#: includes/class-shortcodes.php:1912
+msgid "Uses Tailwind CSS for responsive design"
+msgstr "Tailwind CSS-t használ a reszponzív dizájnhoz"
+
+#: includes/class-shortcodes.php:1913
+msgid "Automatically loads CSS when shortcodes are used"
+msgstr "Automatikusan betölti a CSS-t, amikor shortcode-okat használnak"
+
+#: includes/class-shortcodes.php:1914
+msgid "Modern, mobile-friendly interface"
+msgstr "Modern, mobilbarát felület"
+
+#: includes/class-shortcodes.php:1918
+msgid "Features"
+msgstr "Funkciók"
+
+#: includes/class-shortcodes.php:1920
+msgid "Real-time data from database"
+msgstr "Valós idejű adatok az adatbázisból"
+
+#: includes/class-shortcodes.php:1921
+msgid "Statistics and summaries included"
+msgstr "Statisztikák és összesítők mellékelve"
+
+#: includes/class-shortcodes.php:1922
+msgid "Year level integration for context"
+msgstr "Évfolyam integráció a kontextushoz"
+
+#: includes/class-shortcodes.php:1930
+msgid "Quick Copy - Most Common Usage"
+msgstr "Gyors Másolás - Leggyakoribb Használat"
+
+#: includes/class-shortcodes.php:398
+msgid "No Course Specified"
+msgstr "Nincs Kurzus Megadva"
+
+#: includes/class-shortcodes.php:417
+msgid "No practice hours recorded yet."
+msgstr "Még nincsenek gyakorlati órák rögzítve."
+
+#: includes/class-shortcodes.php:431
+msgid "Total: %s hours | Absences: %s days"
+msgstr "Összesen: %s óra | Hiányzások: %s nap"
+
+#: includes/class-shortcodes.php:440
+msgid "Semester"
+msgstr "Félév"
+
+#: includes/class-shortcodes.php:441
+msgid "Practice Minutes"
+msgstr "Gyakorlati Percek"
+
+#: includes/class-shortcodes.php:442
+msgid "Practice Hours"
+msgstr "Gyakorlati Órák"
+
+#: includes/class-shortcodes.php:443
+msgid "Absence Days"
+msgstr "Hiányzási Napok"
+
+#: includes/class-shortcodes.php:444
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-shortcodes.php:454
+#: includes/class-shortcodes.php:463
+msgid "min"
+msgstr "perc"
+
+#: includes/class-shortcodes.php:461
+#: includes/class-shortcodes.php:516
+#: includes/class-shortcodes.php:553
+#: includes/class-shortcodes.php:555
+msgid "days"
+msgstr "nap"
+
+#: includes/class-shortcodes.php:479
+msgid "Overall Summary Statistics"
+msgstr "Általános Összesítő Statisztikák"
+
+#: includes/class-shortcodes.php:490
+#: includes/class-shortcodes.php:527
+msgid "Total Hours"
+msgstr "Összes Óra"
+
+#: includes/class-shortcodes.php:498
+msgid "Total Courses"
+msgstr "Összes Kurzus"
+
+#: includes/class-shortcodes.php:506
+msgid "Total Records"
+msgstr "Összes Rekord"
+
+#: includes/class-shortcodes.php:514
+msgid "Total Absences"
+msgstr "Összes Hiányzás"
+
+#: includes/class-shortcodes.php:521
+msgid "Hours by Course"
+msgstr "Órák Kurzusonként"
+
+#: includes/class-shortcodes.php:526
+msgid "Course"
+msgstr "Kurzus"
+
+#: includes/class-shortcodes.php:528
+msgid "Records"
+msgstr "Rekordok"
+
+#: includes/class-shortcodes.php:529
+msgid "Absences"
+msgstr "Hiányzások"
+
+#: includes/class-shortcodes.php:530
+msgid "Percentage"
+msgstr "Százalék"
+
+#: includes/class-admin.php:104
+#: includes/class-admin.php:105
+msgid "Settings"
+msgstr "Beállítások"
+
+#: includes/class-year-levels.php:33
+#: includes/class-year-levels.php:34
+msgid "Year Levels"
+msgstr "Évfolyamok"
+
+#: includes/class-document-library.php:35
+#: includes/class-document-library.php:36
+msgid "Document Library"
+msgstr "Dokumentumtár"
+
+#: includes/class-courses.php:33
+#: includes/class-courses.php:34
+msgid "Courses"
+msgstr "Kurzusok"
+
+#: includes/class-schedule-manager.php:43
+#: includes/class-schedule-manager.php:44
+msgid "Schedule Editor"
+msgstr "Órarend Szerkesztő"
+
+#: templates/admin/student-form.php:27
+msgid "Edit Student Information"
+msgstr "Tanuló Információk Szerkesztése"
+
+#: templates/admin/student-form.php:58
+msgid "Select a WordPress user to associate with this student."
+msgstr "Válasszon egy WordPress felhasználót, amelyet ehhez a tanulóhoz társít."
+
+#: templates/admin/student-form.php:69
+msgid "Contact ID: "
+msgstr "Kontakt ID: "
+
+#: templates/admin/student-form.php:73
+msgid "Select a FluentCRM contact to associate with this student."
+msgstr "Válasszon egy FluentCRM kontaktot, amelyet ehhez a tanulóhoz társít."
+
+#: templates/admin/student-form.php:84
+msgid "Select Year Level"
+msgstr "Évfolyam Kiválasztása"
+
+#: templates/admin/student-form.php:94
+msgid "Select the year level for this student."
+msgstr "Válassza ki az évfolyamot ehhez a tanulóhoz."
+
+#: templates/admin/student-form.php:103
+msgid "Optional internal identifier for this student."
+msgstr "Opcionális belső azonosító ehhez a tanulóhoz."
+
+#: templates/admin/student-form.php:129
+msgid "Enter first name..."
+msgstr "Keresztnév megadása..."
+
+#: templates/admin/student-form.php:137
+msgid "Enter last name..."
+msgstr "Vezetéknév megadása..."
+
+#: templates/admin/student-form.php:171
+msgid "Enter email address..."
+msgstr "E-mail cím megadása..."
+
+#: templates/admin/student-form.php:179
+msgid "Enter phone number..."
+msgstr "Telefonszám megadása..."
+
+#: templates/admin/student-form.php:210
+msgid "Enter full address..."
+msgstr "Teljes cím megadása..."
+
+#: templates/admin/student-form.php:218
+msgid "Enter city..."
+msgstr "Város megadása..."
+
+#: templates/admin/student-form.php:234
+msgid "Enter country..."
+msgstr "Ország megadása..."
+
+#: templates/admin/students-list.php:48
+msgid "Showing %d of %d students"
+msgstr "%d tanuló megjelenítése %d-ból"
+
+#: templates/admin/students-list.php:77
+msgid "Page %d of %d"
+msgstr "%d. oldal %d-ból"
+
+#: templates/admin/students-list.php:139
+msgid "Unknown"
+msgstr "Ismeretlen"
+
+#: templates/admin/schedule-editor.php:102
+msgid "Choose the color for the schedule header"
+msgstr "Válassza ki az órarend fejléc színét"
+
+#: templates/admin/schedule-editor.php:120
+msgid "Active Schedule"
+msgstr "Aktív Órarend"
+
+#: templates/admin/schedule-editor.php:122
+msgid "Uncheck to disable this schedule"
+msgstr "Vegye ki a jelölést az órarend letiltásához"
+
+#: templates/admin/schedule-editor.php:135
+msgid "Column Names"
+msgstr "Oszlop Nevek"
+
+#: templates/admin/schedule-editor.php:136
+msgid "Time, Monday, Tuesday, Wednesday, Thursday, Friday"
+msgstr "Idő, Hétfő, Kedd, Szerda, Csütörtök, Péntek"
+
+#: templates/admin/schedule-editor.php:137
+msgid "Enter column names separated by commas"
+msgstr "Adja meg az oszlopneveket vesszővel elválasztva"
+
+#: includes/class-shortcodes.php:719
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-shortcodes.php:871
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-shortcodes.php:1017
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-shortcodes.php:1877
+msgid "Upload Date"
+msgstr "Feltöltés Dátuma"
+
+#: includes/class-shortcodes.php:1878
+msgid "Action"
+msgstr "Művelet"
+
+msgid "Import complete student profiles with all personal and contact information"
+msgstr "Teljes tanuló profilok importálása minden személyes és kapcsolattartási információval"
+
+msgid "📋 Required Fields"
+msgstr "📋 Kötelező Mezők"
+
+msgid "📝 Optional Fields"
+msgstr "📝 Opcionális Mezők"
+
+msgid "Valid email address (unique identifier)"
+msgstr "Érvényes email cím (egyedi azonosító)"
+
+msgid "Student'\''s first name"
+msgstr "Tanuló keresztneve"
+
+msgid "Student'\''s last name"
+msgstr "Tanuló vezetékneve"
+
+msgid "Student ID/code (alphanumeric)"
+msgstr "Tanuló azonosító/kód (alfanumerikus)"
+
+msgid "Birth name if different"
+msgstr "Születési név ha eltér"
+
+msgid "Mother'\''s full name"
+msgstr "Anya teljes neve"
+
+msgid "Phone number (any format)"
+msgstr "Telefonszám (bármilyen formátum)"
+
+msgid "YYYY-MM-DD, DD/MM/YYYY, DD.MM.YYYY"
+msgstr "ÉÉÉÉ-HH-NN, NN/HH/ÉÉÉÉ, NN.HH.ÉÉÉÉ"
+
+msgid "City/place of birth"
+msgstr "Születési hely/város"
+
+msgid "Full address"
+msgstr "Teljes cím"
+
+msgid "City name"
+msgstr "Város neve"
+
+msgid "Postal/ZIP code"
+msgstr "Irányítószám"
+
+msgid "Country name"
+msgstr "Ország neve"
+
+msgid "active, inactive, graduated, etc."
+msgstr "aktív, inaktív, végzett, stb."
+
+msgid "Import detailed practice hours, attendance and semester records"
+msgstr "Részletes gyakorlati órák, jelenlét és szemeszter rekordok importálása"
+
+msgid "Student email (for identification)"
+msgstr "Tanuló email (azonosításhoz)"
+
+msgid "Record date (YYYY-MM-DD, DD/MM/YYYY, DD.MM.YYYY)"
+msgstr "Rekord dátuma (ÉÉÉÉ-HH-NN, NN/HH/ÉÉÉÉ, NN.HH.ÉÉÉÉ)"
+
+msgid "Semester name/number (e.g., \"2024/1\", \"Fall 2024\")"
+msgstr "Szemeszter név/szám (pl. \"2024/1\", \"Ősz 2024\")"
+
+msgid "Practice time in minutes (number)"
+msgstr "Gyakorlati idő percekben (szám)"
+
+msgid "Absence days count (number)"
+msgstr "Hiányzási napok száma (szám)"
+
+msgid "Additional notes or comments"
+msgstr "További megjegyzések vagy kommentek"
+
+msgid "Import comprehensive exam results with scores, grades and certificates"
+msgstr "Átfogó vizsgaeredmények importálása pontszámokkal, jegyekkel és tanúsítványokkal"
+
+msgid "Exam subject/course name"
+msgstr "Vizsga tantárgy/kurzus neve"
+
+msgid "Exam date (YYYY-MM-DD, DD/MM/YYYY, DD.MM.YYYY)"
+msgstr "Vizsga dátuma (ÉÉÉÉ-HH-NN, NN/HH/ÉÉÉÉ, NN.HH.ÉÉÉÉ)"
+
+msgid "Type of exam (e.g., \"midterm\", \"final\", \"quiz\")"
+msgstr "Vizsga típusa (pl. \"félévközi\", \"záróvizsga\", \"kvíz\")"
+
+msgid "Grade/result (e.g., \"A\", \"passed\", \"5\")"
+msgstr "Jegy/eredmény (pl. \"A\", \"megfelelt\", \"5\")"
+
+msgid "Score percentage (0-100)"
+msgstr "Pontszám százalék (0-100)"
+
+msgid "Raw score points (number)"
+msgstr "Nyers pontszám (szám)"
+
+msgid "Certificate number/ID"
+msgstr "Tanúsítvány szám/azonosító"
+
+msgid "Import seminar participation records with attendance tracking and certificates"
+msgstr "Szeminárium részvételi rekordok importálása jelenlét követéssel és tanúsítványokkal"
+
+msgid "Seminar date (YYYY-MM-DD, DD/MM/YYYY, DD.MM.YYYY)"
+msgstr "Szeminárium dátuma (ÉÉÉÉ-HH-NN, NN/HH/ÉÉÉÉ, NN.HH.ÉÉÉÉ)"
+
+msgid "Name/title of the seminar"
+msgstr "Szeminárium neve/címe"
+
+msgid "Duration in hours (number, e.g., 8, 4.5)"
+msgstr "Időtartam órákban (szám, pl. 8, 4.5)"
+
+msgid "Year level ID (number, or set globally)"
+msgstr "Évfolyam azonosító (szám, vagy globálisan beállítva)"
+
+msgid "Participation status (true/false, yes/no, 1/0)"
+msgstr "Részvételi státusz (igaz/hamis, igen/nem, 1/0)"
+
+msgid "Certificate number/ID if issued"
+msgstr "Tanúsítvány szám/azonosító ha kiállítva"
+
+msgid "CSV Data Import"
+msgstr "CSV Adatok Importálása"
+
+msgid "Import student data, hours, exams, and seminars with intelligent column mapping"
+msgstr "Tanuló adatok, órák, vizsgák és szemináriumok importálása intelligens oszlop-hozzárendeléssel"
+
+msgid "Choose Type"
+msgstr "Típus Választása"
+
+msgid "Upload CSV"
+msgstr "CSV Feltöltése"
+
+msgid "Map Columns"
+msgstr "Oszlopok Hozzárendelése"
+
+msgid "Import Data"
+msgstr "Adatok Importálása"
+
+msgid "What would you like to import?"
+msgstr "Mit szeretnél importálni?"
+
+msgid "Year Level (Optional)"
+msgstr "Évfolyam (Opcionális)"
+
+msgid "Select year level (optional)"
+msgstr "Évfolyam kiválasztása (opcionális)"
+
+msgid "Apply this year level to all imported students/records."
+msgstr "Alkalmazza ezt az évfolyamot az összes importált tanulóra/rekordra."
+
+msgid "Course (Optional)"
+msgstr "Kurzus (Opcionális)"
+
+msgid "Select course (optional)"
+msgstr "Kurzus kiválasztása (opcionális)"
+
+msgid "Apply this course to all imported hour and exam records."
+msgstr "Alkalmazza ezt a kurzust az összes importált óra és vizsga rekordra."
+
+msgid "Upload Your CSV File"
+msgstr "CSV Fájl Feltöltése"
+
+msgid "Drop your CSV file here or click to browse"
+msgstr "Húzza ide a CSV fájlt vagy kattintson a tallózáshoz"
+
+msgid "Supports .csv files up to 2MB"
+msgstr "Támogatja a .csv fájlokat 2MB-ig"
+
+msgid "After upload, you'll be able to map your CSV columns to database fields using our visual interface."
+msgstr "Feltöltés után képes lesz hozzárendelni a CSV oszlopokat az adatbázis mezőkhöz a vizuális felületünk segítségével."
+
+msgid "Import in Progress..."
+msgstr "Import folyamatban..."
+
+msgid "Please wait while we process your data..."
+msgstr "Kérjük várjon, amíg feldolgozzuk az adatokat..."
+
+msgid "🎯 Map Your CSV Columns"
+msgstr "🎯 CSV Oszlopok Hozzárendelése"
+
+msgid "Smart column detection has pre-mapped your fields. Review and adjust as needed:"
+msgstr "Az intelligens oszlopfelismerés előre hozzárendelte a mezőket. Ellenőrizze és szükség szerint módosítsa:"
+
+msgid "Cancel"
+msgstr "Mégse"
+
+msgid "✨ Start Import"
+msgstr "✨ Import Indítása"
+
+msgid "CSV Format Guide"
+msgstr "CSV Formátum Útmutató"
+
+msgid "Don't worry about exact column names - our smart mapping will detect your fields automatically!"
+msgstr "Ne izguljon a pontos oszlopnevek miatt - az intelligens hozzárendelésünk automatikusan felismeri a mezőket!"
+
+msgid "Pro Tips"
+msgstr "Profi Tippek"
+
+msgid "Use any column names you want - our smart detection will map them automatically"
+msgstr "Használjon bármilyen oszlopnevet - az intelligens felismerésünk automatikusan hozzárendeli őket"
+
+msgid "Date formats: YYYY-MM-DD, DD/MM/YYYY, or DD.MM.YYYY all work perfectly"
+msgstr "Dátum formátumok: ÉÉÉÉ-HH-NN, NN/HH/ÉÉÉÉ, vagy NN.HH.ÉÉÉÉ mind tökéletesen működik"
+
+msgid "Students are matched by email first, then by name for maximum accuracy"
+msgstr "A tanulók először email alapján, majd név alapján kerülnek azonosításra a maximális pontosság érdekében"
+
+msgid "Duplicate records are automatically detected and skipped"
+msgstr "A duplikált rekordok automatikusan felismerésre és kihagyásra kerülnek"
+
+#: templates/admin/settings.php:67
+#: templates/admin/settings.php:766
+msgid "Display Options"
+msgstr "Megjelenítési beállítások"
+
+#: templates/admin/settings.php:767
+msgid "Configure which columns are visible in tables and shortcodes."
+msgstr "Állítsa be, mely oszlopok legyenek láthatók a táblázatokban és shortcode-okban."
+
+#: templates/admin/settings.php:775
+msgid "Hours Table Columns"
+msgstr "Órák táblázat oszlopai"
+
+#: templates/admin/settings.php:776
+msgid "Select which columns should be visible in the hours table (admin view and shortcode)."
+msgstr "Válassza ki, mely oszlopok legyenek láthatók az órák táblázatban (admin nézet és shortcode)."
+
+#: templates/admin/settings.php:801
+msgid "(required)"
+msgstr "(kötelező)"
+
+#: templates/admin/settings.php:819
+msgid "Reset to Defaults"
+msgstr "Alapértékek visszaállítása"
+
+#: templates/admin/settings.php:828
+msgid "Save Display Settings"
+msgstr "Megjelenítési beállítások mentése"
+
+#: templates/admin/settings.php:1179
+msgid "Error saving display settings."
+msgstr "Hiba a megjelenítési beállítások mentése közben."
+
+#: templates/admin/settings.php:1205
+msgid "Error resetting display settings."
+msgstr "Hiba a megjelenítési beállítások visszaállítása közben."
+
+#: templates/admin/settings.php:1191
+msgid "Are you sure you want to reset all display options to their default values?"
+msgstr "Biztosan visszaállítja az összes megjelenítési beállítást az alapértelmezett értékekre?"
+
+#: includes/class-admin.php:1811
+msgid "Display settings saved successfully."
+msgstr "Megjelenítési beállítások sikeresen mentve."
+
+#: includes/class-admin.php:1815
+msgid "Error saving display settings."
+msgstr "Hiba a megjelenítési beállítások mentése közben."
+
+#: includes/class-admin.php:1847
+msgid "Display settings reset to defaults successfully."
+msgstr "Megjelenítési beállítások sikeresen visszaállítva az alapértékekre."
+
+#: includes/class-admin.php:1851
+msgid "Error resetting display settings."
+msgstr "Hiba a megjelenítési beállítások visszaállítása közben."
+
+#: includes/class-display-options.php:104
+msgid "Date"
+msgstr "Dátum"
+
+#: includes/class-display-options.php:105
+msgid "Type"
+msgstr "Típus"
+
+#: includes/class-display-options.php:106
+msgid "Note"
+msgstr "Megjegyzés"
+
+#: includes/class-admin.php:845
+msgid "Please provide at least one field to save."
+msgstr "Kérem, adjon meg legalább egy mezőt a mentéshez."
+
+#: includes/class-admin.php:851
+msgid "Invalid date format. Use YYYY-MM-DD."
+msgstr "Érvénytelen dátum formátum. Használja az ÉÉÉÉ-HH-NN formátumot."
+
+#: includes/class-shortcodes.php:523
+msgid "Total: %s hours"
+msgstr "Összesen: %s óra"
+
+#: includes/class-shortcodes.php:526
+msgid "Absences: %s days"
+msgstr "Hiányzások: %s nap"
+
+#: templates/admin/student-view.php:442
+#: templates/admin/partials/seminars-table.php:11
+#: includes/class-shortcodes.php:823
+msgid "Start Date"
+msgstr "Kezdő dátum"
+
+#: templates/admin/student-view.php:447
+#: templates/admin/partials/seminars-table.php:15
+#: includes/class-shortcodes.php:824
+msgid "End Date"
+msgstr "Befejező dátum"
+
+#: templates/admin/student-view.php:447
+msgid "(optional - for multi-day seminars)"
+msgstr "(opcionális - több napos szemináriumokhoz)"
+
+#: templates/admin/partials/seminars-table.php:19
+msgid "Seminar Name"
+msgstr "Szeminárium neve"
+
+#: templates/admin/student-view.php:538
+msgid "Seminar"
+msgstr "Szeminárium"
+
+#: templates/admin/student-view.php:540
+msgid "Select Seminar"
+msgstr "Válassz szemináriumot"
+
+#: templates/admin/student-view.php:554
+msgid "Payment Type"
+msgstr "Fizetés típusa"
+
+#: templates/admin/student-view.php:558
+msgid "New Fee (Full amount)"
+msgstr "Új tandíj (Teljes összeg)"
+
+#: templates/admin/student-view.php:562
+msgid "Payment for existing fee"
+msgstr "Részlet meglévő tandíjra"
+
+#: templates/admin/student-view.php:568
+msgid "Select Existing Fee"
+msgstr "Válassz meglévő tandíjat"
+
+#: templates/admin/student-view.php:570
+msgid "Select Fee"
+msgstr "Válassz tandíjat"
+
+#: templates/admin/student-view.php:581
+msgid "Payment Amount (Ft)"
+msgstr "Befizetett összeg (Ft)"
+
+#: templates/admin/student-view.php:972
+msgid "Remaining"
+msgstr "Hátralevő"
+
+#: templates/admin/student-view.php:985
+msgid "Remaining to pay"
+msgstr "Hátralevő összeg"
+
+#: templates/admin/student-view.php:997
+msgid "Add Payment"
+msgstr "Befizetés hozzáadása"
+
+#: templates/admin/partials/tuition-fees-table.php:31
+msgid "Description"
+msgstr "Leírás"
+
+#: templates/admin/partials/tuition-fees-table.php:64
+#: templates/admin/partials/tuition-fees-table.php:66
+msgid "Tuition Fee"
+msgstr "Tandíj"
+
+#: templates/admin/partials/tuition-fees-table.php:107
+msgid "+ Add Payment"
+msgstr "+ Befizetés"
+
+#: templates/admin/partials/tuition-fees-table.php:119
+msgid "Payment"
+msgstr "Befizetés"
+
+#: templates/admin/student-view.php:577
+msgid "Total Amount Payable (Ft)"
+msgstr "Fizetendő teljes összeg (Ft)"
+
+#: templates/admin/student-view.php:582
+msgid "Paid Amount (Ft)"
+msgstr "Befizetett összeg (Ft)"
+
+# Global Seminars - Magyar fordítások
+msgid "Seminars"
+msgstr "Szemináriumok"
+
+msgid "Global Seminars"
+msgstr "Globális Szemináriumok"
+
+msgid "Add New Seminar"
+msgstr "Új Szeminárium Hozzáadása"
+
+msgid "Search seminars..."
+msgstr "Szemináriumok keresése..."
+
+msgid "All Status"
+msgstr "Minden Státusz"
+
+msgid "Period"
+msgstr "Időszak"
+
+msgid "Assignment"
+msgstr "Hozzárendelés"
+
+msgid "No global seminars found. Click \"Add New Seminar\" to create one."
+msgstr "Nincs globális szeminárium. Kattints az \"Új Szeminárium Hozzáadása\" gombra egy létrehozásához."
+
+msgid "All Students"
+msgstr "Minden Hallgató"
+
+msgid "Selected"
+msgstr "Kiválasztva"
+
+msgid "students"
+msgstr "hallgató"
+
+msgid "Details"
+msgstr "Részletek"
+
+msgid "Add Global Seminar"
+msgstr "Globális Szeminárium Hozzáadása"
+
+msgid "Seminar Name"
+msgstr "Szeminárium Neve"
+
+msgid "Start Date"
+msgstr "Kezdő Dátum"
+
+msgid "End Date"
+msgstr "Befejező Dátum"
+
+msgid "optional"
+msgstr "opcionális"
+
+msgid "Description"
+msgstr "Leírás"
+
+msgid "Assignment Type"
+msgstr "Hozzárendelés Típusa"
+
+msgid "Year Levels"
+msgstr "Évfolyamok"
+
+msgid "Manual Selection"
+msgstr "Kézi Kiválasztás"
+
+msgid "Select Year Levels"
+msgstr "Válassz Évfolyamokat"
+
+msgid "Select Students..."
+msgstr "Hallgatók Kiválasztása..."
+
+msgid "Save & Assign"
+msgstr "Mentés és Hozzárendelés"
+
+msgid "Select Students"
+msgstr "Hallgatók Kiválasztása"
+
+msgid "All Year Levels"
+msgstr "Minden Évfolyam"
+
+msgid "Loading students..."
+msgstr "Hallgatók betöltése..."
+
+msgid "Confirm Selection"
+msgstr "Kiválasztás Megerősítése"
+
+msgid "students selected"
+msgstr "hallgató kiválasztva"
+
+msgid "Edit Global Seminar"
+msgstr "Globális Szeminárium Szerkesztése"
+
+msgid "Are you sure you want to delete this seminar? Student records will be preserved but disconnected."
+msgstr "Biztosan törölni szeretnéd ezt a szemináriumot? A hallgatói rekordok megmaradnak, de leválasztásra kerülnek."
+
+msgid "selected"
+msgstr "kiválasztva"
+
+msgid "No students found."
+msgstr "Nem található hallgató."
+
+msgid "Back to Seminars"
+msgstr "Vissza a Szemináriumokhoz"
+
+msgid "Participants"
+msgstr "Résztvevők"
+
+msgid "Selected: Mark as Participated"
+msgstr "Kijelöltek: Teljesítve"
+
+msgid "Selected: Mark as Not Participated"
+msgstr "Kijelöltek: Nem Teljesített"
+
+msgid "Tip: Select students below using checkboxes, then use these buttons for bulk actions"
+msgstr "Tipp: Jelöld ki a hallgatókat lent a checkboxokkal, majd használd ezeket a gombokat tömeges műveletekhez"
+
+msgid "Select All"
+msgstr "Mindet Kijelöl"
+
+msgid "Search participants..."
+msgstr "Résztvevők keresése..."
+
+msgid "All"
+msgstr "Összes"
+
+msgid "Participated"
+msgstr "Teljesítve"
+
+msgid "Not Participated"
+msgstr "Nem teljesített"
+
+msgid "Code"
+msgstr "Kód"
+
+msgid "Year Level"
+msgstr "Évfolyam"
+
+msgid "Certificate"
+msgstr "Tanúsítvány"
+
+msgid "Note"
+msgstr "Megjegyzés"
+
+msgid "No participants found."
+msgstr "Nem található résztvevő."
+
+msgid "Certificate ID..."
+msgstr "Tanúsítvány azonosító..."
+
+msgid "Note..."
+msgstr "Megjegyzés..."
+
+msgid "participants selected"
+msgstr "résztvevő kiválasztva"
+
+msgid "Mark selected students as participated?"
+msgstr "Kijelölt hallgatókat részt vettként jelölöd?"
+
+msgid "Mark selected students as NOT participated?"
+msgstr "Kijelölt hallgatókat NEM részt vettként jelölöd?"
+
+msgid "Updated successfully"
+msgstr "Sikeresen frissítve"
+
+msgid "Insufficient permissions."
+msgstr "Nincs megfelelő jogosultság."
+
+msgid "Insufficient permissions"
+msgstr "Nincs megfelelő jogosultság"
+
+msgid "Global seminar updated successfully."
+msgstr "Globális szeminárium sikeresen frissítve."
+
+msgid "Global seminar created successfully."
+msgstr "Globális szeminárium sikeresen létrehozva."
+
+msgid "Error saving global seminar."
+msgstr "Hiba a globális szeminárium mentésekor."
+
+msgid "Error deleting global seminar."
+msgstr "Hiba a globális szeminárium törlésekor."
+
+msgid "Global seminar deleted successfully."
+msgstr "Globális szeminárium sikeresen törölve."
+
+msgid "%d student(s) updated successfully."
+msgstr "%d hallgató sikeresen frissítve."
+
+msgid "Error updating field."
+msgstr "Hiba a mező frissítésekor."
+
+msgid "Field updated successfully."
+msgstr "Mező sikeresen frissítve."
+
+msgid "%d student(s) assigned successfully."
+msgstr "%d hallgató sikeresen hozzárendelve."
+
+msgid "Invalid seminar ID."
+msgstr "Érvénytelen szeminárium azonosító."
+
+msgid "Seminar not found."
+msgstr "Szeminárium nem található."
+
+msgid "Manage your selected students. Uncheck to remove from selection."
+msgstr "Kezeld a kiválasztott hallgatókat. A kijelölés törlésével eltávolítod a listáról."
+
+msgid "Clear All"
+msgstr "Összes Törlése"
+
+msgid "No students selected yet."
+msgstr "Még nincs kiválasztott hallgató."
+
+msgid "Clear all selected students?"
+msgstr "Töröljük az összes kiválasztott hallgatót?"
+
+msgid "Click to remove"
+msgstr "Kattints az eltávolításhoz"
+
+msgid "Actions"
+msgstr "Műveletek"
+
+msgid "Remove from seminar"
+msgstr "Eltávolítás a szemináriumról"
+
+msgid "Remove"
+msgstr "Eltávolítás"
+
+msgid "from this seminar?"
+msgstr "a szemináriumról?"
+
+msgid "This will delete their seminar record. This action cannot be undone."
+msgstr "Ez törli a hallgató szeminárium rekordját. Ez a művelet nem visszavonható."
+
+msgid "Error removing participant. Please try again."
+msgstr "Hiba a résztvevő eltávolítása közben. Kérlek próbáld újra."
+
+msgid "Invalid participant ID."
+msgstr "Érvénytelen résztvevő azonosító."
+
+msgid "Error removing participant."
+msgstr "Hiba a résztvevő eltávolításakor."
+
+msgid "Participant removed successfully."
+msgstr "Résztvevő sikeresen eltávolítva."
+
+msgid "-- Select Global Seminar (Optional) --"
+msgstr "-- Válassz Globális Szemináriumot (Opcionális) --"
+
+msgid "If you want to assign the student to an existing global seminar, select it here. Leave empty to create a custom seminar record instead."
+msgstr "Ha a hallgatót egy meglévő globális szemináriumhoz szeretnéd rendelni, válaszd ki itt. Hagyd üresen, ha egyedi szeminárium rekordot szeretnél létrehozni helyette."
+
+msgid "Required if no global seminar is selected. The name of the seminar. Can be a form field or static text."
+msgstr "Kötelező, ha nincs globális szeminárium kiválasztva. A szeminárium neve. Lehet űrlap mező vagy statikus szöveg."
+
+msgid "Required if no global seminar is selected. The start date of the seminar (format: YYYY-MM-DD)."
+msgstr "Kötelező, ha nincs globális szeminárium kiválasztva. A szeminárium kezdő dátuma (formátum: ÉÉÉÉ-HH-NN)."
+
+msgid "Assigned to global seminar: %s"
+msgstr "Hozzárendelve a globális szemináriumhoz: %s"
+
+msgid "Seminar name is required. Either select a global seminar or provide a seminar name."
+msgstr "A szeminárium neve kötelező. Válassz egy globális szemináriumot vagy add meg a szeminárium nevét."
+
+msgid "Seminar date is required. Either select a global seminar or provide a seminar date."
+msgstr "A szeminárium dátuma kötelező. Vagy válassz ki egy globális szemináriumot, vagy adj meg egy dátumot."
+
+msgid "Already Participant"
+msgstr "Már résztvevő"
+
+msgid "Automatically created from FluentForm submission #%d"
+msgstr "Automatikusan létrehozva űrlap beküldésből #%d"

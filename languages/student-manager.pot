@@ -1,0 +1,2805 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Student Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-23 01:47+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-admin.php:37
+#: includes/class-admin.php:38
+msgid "Students"
+msgstr ""
+
+#: includes/class-admin.php:46
+#: includes/class-admin.php:47
+msgid "All Students"
+msgstr ""
+
+#: includes/class-admin.php:54
+#: includes/class-admin.php:55
+msgid "Add New Student"
+msgstr ""
+
+#: includes/class-admin.php:62
+#: includes/class-admin.php:63
+msgid "Import CSV"
+msgstr ""
+
+#: includes/class-admin.php:70
+#: includes/class-admin.php:71
+msgid "Reports"
+msgstr ""
+
+#: includes/class-capabilities.php:44
+msgid "Student Coordinator"
+msgstr ""
+
+#: templates/admin/students-list.php:8
+msgid "Add New"
+msgstr ""
+
+msgid "Back to List"
+msgstr ""
+
+msgid "Add Hours"
+msgstr ""
+
+msgid "Student Saved Successfully"
+msgstr ""
+
+msgid "Birth Place"
+msgstr ""
+
+msgid "Practice Hours"
+msgstr ""
+
+msgid "Internal Code"
+msgstr ""
+
+msgid "Financial Summary"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Course"
+msgstr ""
+
+msgid "Total Amount"
+msgstr ""
+
+msgid "Paid Amount"
+msgstr ""
+
+msgid "Due Amount"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Metric"
+msgstr ""
+
+msgid "Amount"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Total Paid"
+msgstr ""
+
+msgid "Total Due"
+msgstr ""
+
+msgid "No documents available"
+msgstr ""
+
+msgid "There are currently no documents available for your year level."
+msgstr ""
+
+#: includes/class-year-levels.php:51
+msgid "Year Levels Management"
+msgstr ""
+
+#: includes/class-year-levels.php:54
+msgid "Add New Year Level"
+msgstr ""
+
+#: includes/class-year-levels.php:67
+msgid "e.g., \"1st Year\", \"2nd Year\", \"Final Year\""
+msgstr ""
+
+#: includes/class-year-levels.php:75
+msgid "Short code, e.g., \"Y1\", \"Y2\", \"FINAL\""
+msgstr ""
+
+#: includes/class-year-levels.php:86
+msgid "Optional description for this year level"
+msgstr ""
+
+#: includes/class-year-levels.php:94
+msgid "Lower numbers appear first in lists"
+msgstr ""
+
+#: includes/class-year-levels.php:101
+msgid "Save Year Level"
+msgstr ""
+
+#: includes/class-year-levels.php:111
+msgid "Existing Year Levels"
+msgstr ""
+
+#: includes/class-year-levels.php:113
+msgid "No year levels created yet."
+msgstr ""
+
+#: includes/class-year-levels.php:232
+msgid "Error saving year level."
+msgstr ""
+
+#: includes/class-year-levels.php:243
+msgid "Are you sure you want to delete this year level?"
+msgstr ""
+
+#: includes/class-year-levels.php:258
+msgid "Error deleting year level."
+msgstr ""
+
+#: includes/class-year-levels.php:291
+msgid "Name and code are required."
+msgstr ""
+
+#: includes/class-courses.php:51
+msgid "Courses Management"
+msgstr ""
+
+#: includes/class-courses.php:54
+msgid "Add New Course"
+msgstr ""
+
+#: includes/class-courses.php:64
+msgid "Course Name"
+msgstr ""
+
+#: includes/class-courses.php:67
+msgid "e.g., \"Mathematics\", \"English Literature\", \"Computer Science\""
+msgstr ""
+
+#: includes/class-courses.php:72
+msgid "Course Code"
+msgstr ""
+
+#: includes/class-courses.php:75
+msgid "Short code, e.g., \"MATH101\", \"ENG201\", \"CS301\""
+msgstr ""
+
+#: includes/class-courses.php:86
+msgid "Optional description for this course"
+msgstr ""
+
+#: includes/class-courses.php:101
+msgid "Save Course"
+msgstr ""
+
+#: includes/class-courses.php:111
+msgid "Existing Courses"
+msgstr ""
+
+#: includes/class-courses.php:113
+msgid "No courses created yet."
+msgstr ""
+
+#: includes/class-courses.php:119
+msgid "Course Name"
+msgstr ""
+
+#: includes/class-courses.php:123
+msgid "Usage"
+msgstr ""
+
+#: includes/class-courses.php:140
+msgid "records"
+msgstr ""
+
+# Student Registration Form Strings
+#: includes/class-shortcodes.php:975
+msgid "Registration Not Available"
+msgstr ""
+
+#: includes/class-shortcodes.php:976
+msgid "Student registration is currently disabled. Please contact the administrator."
+msgstr ""
+
+#: templates/admin/schedule-editor.php:2
+msgid "Schedule Editor"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:6
+msgid "Existing Schedules"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:8
+msgid "No schedules created yet."
+msgstr ""
+
+#: templates/admin/schedule-editor.php:14
+msgid "Title"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:15
+msgid "Year Level"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:17
+msgid "Shortcode"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:18
+msgid "Created"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:35
+msgid "All Year Levels"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:40
+msgid "Active"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:42
+msgid "Inactive"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:50
+msgid "Copy shortcode"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:75
+msgid "Create New Schedule"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:84
+msgid "Create New Schedule"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:93
+msgid "Schedule Title"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:94
+msgid "e.g., Weekly Schedule, Exam Schedule"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:97
+msgid "Header Color"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:136
+msgid "Time, Monday, Tuesday, Wednesday, Thursday, Friday"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:137
+msgid "Enter column names separated by commas"
+msgstr ""
+
+#: includes/class-shortcodes.php:719
+msgid "Date"
+msgstr ""
+
+#: includes/class-shortcodes.php:871
+msgid "Date"
+msgstr ""
+
+#: includes/class-shortcodes.php:1017
+msgid "Date"
+msgstr ""
+
+#: includes/class-shortcodes.php:1877
+msgid "Upload Date"
+msgstr ""
+
+#: includes/class-shortcodes.php:1878
+msgid "Action"
+msgstr ""
+
+#: templates/admin/settings.php:607
+msgid "Provides a registration form for new students to create their accounts and profiles."
+msgstr ""
+
+#: templates/admin/settings.php:617
+msgid "Important:"
+msgstr ""
+
+#: templates/admin/settings.php:618
+msgid "This shortcode only works when \"Enable automatic student creation\" is enabled in the settings above."
+msgstr ""
+
+#: templates/admin/settings.php:626
+msgid "Shows student registration form"
+msgstr ""
+
+#: templates/admin/settings.php:40
+msgid "General"
+msgstr ""
+
+#: templates/admin/settings.php:47
+msgid "FluentCRM Integration"
+msgstr ""
+
+#: templates/admin/settings.php:59
+msgid "Shortcodes"
+msgstr ""
+
+#: templates/admin/settings.php:66
+msgid "Advanced"
+msgstr ""
+
+#: templates/admin/settings.php:450
+msgid "Available Shortcodes"
+msgstr ""
+
+#: templates/admin/settings.php:451
+msgid "Copy and paste these shortcodes into your pages or posts to display student data."
+msgstr ""
+
+#: templates/admin/settings.php:678
+msgid "Copy to clipboard"
+msgstr ""
+
+#: templates/admin/settings.php:76
+msgid "General Settings"
+msgstr ""
+
+#: templates/admin/settings.php:77
+msgid "Configure plugin behavior and data management options."
+msgstr ""
+
+#: templates/admin/settings.php:86
+msgid "Data Management"
+msgstr ""
+
+#: templates/admin/settings.php:96
+msgid "Important"
+msgstr ""
+
+#: templates/admin/settings.php:98
+msgid "These settings control what happens to your data when the plugin is uninstalled. Please review carefully."
+msgstr ""
+
+#: templates/admin/settings.php:117
+msgid "Delete all data when plugin is uninstalled"
+msgstr ""
+
+#: templates/admin/settings.php:120
+msgid "When checked, all student data, database tables, and settings will be permanently deleted when the plugin is uninstalled. When unchecked, your data will be preserved for future use."
+msgstr ""
+
+#: templates/admin/settings.php:133
+msgid "Warning"
+msgstr ""
+
+#: templates/admin/settings.php:135
+msgid "If you check this option and uninstall the plugin, ALL student data will be permanently deleted and cannot be recovered. This includes:"
+msgstr ""
+
+#: templates/admin/settings.php:137
+msgid "All student records"
+msgstr ""
+
+#: templates/admin/settings.php:138
+msgid "Hours, exams, and seminar data"
+msgstr ""
+
+#: templates/admin/settings.php:139
+msgid "Audit logs and history"
+msgstr ""
+
+#: templates/admin/settings.php:140
+msgid "Plugin settings and configurations"
+msgstr ""
+
+#: templates/admin/settings.php:141
+msgid "FluentCRM integration data"
+msgstr ""
+
+#: templates/admin/settings.php:151
+msgid "Automatic Student Creation"
+msgstr ""
+
+#: templates/admin/settings.php:152
+msgid "Automatically create student records when new WordPress users are registered with specific roles."
+msgstr ""
+
+#: templates/admin/settings.php:168
+msgid "Enable automatic student creation"
+msgstr ""
+
+#: templates/admin/settings.php:171
+msgid "When enabled, student records will be automatically created for new WordPress users with the selected roles."
+msgstr ""
+
+#: templates/admin/settings.php:177
+msgid "Select roles for automatic student creation:"
+msgstr ""
+
+#: templates/admin/settings.php:200
+msgid "Select which user roles should automatically get student records created. Common choices are \"Student\" or \"Subscriber\"."
+msgstr ""
+
+#: templates/admin/settings.php:213
+msgid "How it works"
+msgstr ""
+
+#: templates/admin/settings.php:215
+msgid "When a new WordPress user is registered with one of the selected roles, a student record will be automatically created with:"
+msgstr ""
+
+#: templates/admin/settings.php:217
+msgid "User ID linked to the WordPress user"
+msgstr ""
+
+#: templates/admin/settings.php:218
+msgid "Status set to \"Active\""
+msgstr ""
+
+#: templates/admin/settings.php:219
+msgid "Empty internal code (can be filled later)"
+msgstr ""
+
+#: templates/admin/settings.php:220
+msgid "Audit log entry for tracking"
+msgstr ""
+
+#: templates/admin/settings.php:235
+msgid "Save Settings"
+msgstr ""
+
+#: templates/admin/settings.php:246
+msgid "Configure FluentCRM integration features and automation settings."
+msgstr ""
+
+#: templates/admin/settings.php:260
+msgid "FluentCRM Plugin Required"
+msgstr ""
+
+#: templates/admin/settings.php:262
+msgid "FluentCRM plugin is not installed or activated. Please install and activate FluentCRM to use these integration features."
+msgstr ""
+
+#: templates/admin/settings.php:265
+msgid "Install FluentCRM"
+msgstr ""
+
+#: templates/admin/settings.php:297
+msgid "Master switch to enable or disable all FluentCRM integration features."
+msgstr ""
+
+#: templates/admin/settings.php:306
+msgid "Profile Section"
+msgstr ""
+
+#: templates/admin/settings.php:321
+msgid "Show Student Activities in Contact Profile"
+msgstr ""
+
+#: templates/admin/settings.php:324
+msgid "Displays student statistics and recent activities in FluentCRM contact profiles."
+msgstr ""
+
+#: templates/admin/settings.php:332
+msgid "Automatic Notes"
+msgstr ""
+
+#: templates/admin/settings.php:347
+msgid "Create Notes for Student Activities"
+msgstr ""
+
+#: templates/admin/settings.php:350
+msgid "Automatically creates notes in FluentCRM when hours, exams, or seminars are added."
+msgstr ""
+
+#: templates/admin/settings.php:358
+msgid "Activity Timeline"
+msgstr ""
+
+#: templates/admin/settings.php:373
+msgid "Track Student Lifecycle in Timeline"
+msgstr ""
+
+#: templates/admin/settings.php:376
+msgid "Creates timeline entries for student creation, updates, and status changes."
+msgstr ""
+
+#: templates/admin/settings.php:384
+msgid "Automation Triggers"
+msgstr ""
+
+#: templates/admin/settings.php:399
+msgid "Enable Custom Automation Triggers"
+msgstr ""
+
+#: templates/admin/settings.php:402
+msgid "Provides custom triggers for FluentCRM automations (status changes, excellent results, etc.)."
+msgstr ""
+
+#: templates/admin/settings.php:417
+msgid "Integration Features"
+msgstr ""
+
+#: templates/admin/settings.php:420
+msgid "📊 Student statistics and activity overview in contact profiles"
+msgstr ""
+
+#: templates/admin/settings.php:421
+msgid "📝 Automatic notes for hours, exams, and seminars with emoji formatting"
+msgstr ""
+
+#: templates/admin/settings.php:422
+msgid "📈 Activity timeline tracking for student lifecycle events"
+msgstr ""
+
+#: templates/admin/settings.php:423
+msgid "🏷️ Automatic tag management based on student status"
+msgstr ""
+
+#: templates/admin/settings.php:424
+msgid "⚡ Custom automation triggers for excellent results and status changes"
+msgstr ""
+
+
+#: templates/admin/settings.php:716
+msgid "Exam Types Management"
+msgstr ""
+
+#: templates/admin/settings.php:717
+msgid "Manage the available exam types that can be selected when adding or editing exams."
+msgstr ""
+
+#: templates/admin/settings.php:721
+msgid "Current Exam Types"
+msgstr ""
+
+
+#: templates/admin/settings.php:741
+msgid "Edit"
+msgstr ""
+
+#: templates/admin/settings.php:744
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/settings.php:766
+msgid "Data Backup Recommendation"
+msgstr ""
+
+#: templates/admin/settings.php:768
+msgid "Before uninstalling the plugin, we recommend creating a backup of your student data. You can export reports or use your hosting provider's database backup tools to preserve your information."
+msgstr ""
+
+#: templates/admin/settings.php:780
+msgid "Add Exam Type"
+msgstr ""
+
+#: templates/admin/settings.php:785
+msgid "Type Name"
+msgstr ""
+
+#: templates/admin/settings.php:791
+msgid "Cancel"
+msgstr ""
+
+#: templates/admin/settings.php:794
+msgid "Save"
+msgstr ""
+
+#: includes/class-shortcodes.php:1828
+msgid "Available Documents"
+msgstr ""
+
+#: includes/class-shortcodes.php:314
+msgid "Birth Place:"
+msgstr ""
+
+#: includes/class-shortcodes.php:464
+#: includes/class-shortcodes.php:705
+#: includes/class-shortcodes.php:857
+#: includes/class-shortcodes.php:1003
+msgid "Internal Code:"
+msgstr ""
+
+#: includes/class-shortcodes.php:1018
+msgid "Course"
+msgstr ""
+
+#: includes/class-shortcodes.php:1019
+msgid "Total Amount"
+msgstr ""
+
+#: includes/class-shortcodes.php:1020
+msgid "Paid Amount"
+msgstr ""
+
+#: includes/class-shortcodes.php:1021
+msgid "Due Amount"
+msgstr ""
+
+#: includes/class-shortcodes.php:1022
+msgid "Status"
+msgstr ""
+
+#: includes/class-shortcodes.php:1095
+msgid "Number of tuition fee records"
+msgstr ""
+
+#: includes/class-shortcodes.php:1109
+msgid "Total tuition fees charged"
+msgstr ""
+
+#: includes/class-shortcodes.php:1123
+msgid "Total amount paid so far"
+msgstr ""
+
+#: includes/class-shortcodes.php:1137
+msgid "Outstanding balance to be paid"
+msgstr ""
+
+#: includes/class-shortcodes.php:872
+msgid "Name"
+msgstr ""
+
+#: includes/class-shortcodes.php:873
+msgid "Hours"
+msgstr ""
+
+#: includes/class-shortcodes.php:874
+msgid "Certificate"
+msgstr ""
+
+#: includes/class-shortcodes.php:875
+msgid "Participated"
+msgstr ""
+
+#: includes/class-shortcodes.php:923
+msgid "Total Seminars"
+msgstr ""
+
+#: includes/class-shortcodes.php:927
+msgid "Participated"
+msgstr ""
+
+#: includes/class-shortcodes.php:931
+msgid "Total Hours"
+msgstr ""
+
+#: includes/class-shortcodes.php:935
+msgid "Certificates"
+msgstr ""
+
+#: includes/class-shortcodes.php:895
+#: includes/class-shortcodes.php:902
+msgid "Yes"
+msgstr ""
+
+#: includes/class-shortcodes.php:897
+#: includes/class-shortcodes.php:904
+msgid "No"
+msgstr ""
+
+#: includes/class-shortcodes.php:712
+msgid "No exam results recorded yet."
+msgstr ""
+
+#: templates/admin/student-view.php:608
+#: templates/admin/student-view.php:673
+#: templates/admin/student-view.php:738
+#: templates/admin/student-view.php:790
+#: templates/admin/settings.php:765
+msgid "Save"
+msgstr ""
+
+#: templates/admin/student-view.php:837
+#: templates/admin/student-view.php:937
+#: templates/admin/student-view.php:1037
+#: templates/admin/student-view.php:1133
+msgid "Saving..."
+msgstr ""
+
+#: includes/class-shortcodes.php:1017
+msgid "No tuition fees recorded yet."
+msgstr ""
+
+#: includes/class-shortcodes.php:1059
+msgid "Paid"
+msgstr ""
+
+#: includes/class-shortcodes.php:1061
+msgid "Partial"
+msgstr ""
+
+#: includes/class-shortcodes.php:1063
+msgid "Unpaid"
+msgstr ""
+
+#: includes/class-shortcodes.php:725
+msgid "Exam Type"
+msgstr ""
+
+#: includes/class-shortcodes.php:726
+msgid "Score"
+msgstr ""
+
+#: includes/class-shortcodes.php:727
+msgid "Percentage"
+msgstr ""
+
+#: includes/class-shortcodes.php:754
+#: includes/class-shortcodes.php:760
+msgid "Passed"
+msgstr ""
+
+#: includes/class-shortcodes.php:756
+#: includes/class-shortcodes.php:762
+msgid "Failed"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:151
+msgid "Add Row"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:159
+msgid "Save Schedule"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:162
+msgid "Cancel"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:446
+msgid "Edit Schedule"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:484
+msgid "Are you sure you want to delete this schedule?"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:574
+msgid "Delete Row"
+msgstr ""
+
+#: includes/class-document-library.php:65
+msgid "Document Library Management"
+msgstr ""
+
+#: includes/class-document-library.php:68
+msgid "Upload New Document"
+msgstr ""
+
+#: includes/class-document-library.php:88
+msgid "Optional description for the document"
+msgstr ""
+
+#: includes/class-document-library.php:96
+msgid "All Year Levels"
+msgstr ""
+
+#: includes/class-document-library.php:131
+msgid "Allowed formats: PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX, TXT, JPG, JPEG, PNG, GIF"
+msgstr ""
+
+#: includes/class-document-library.php:159
+msgid "Upload Document"
+msgstr ""
+
+#: includes/class-document-library.php:169
+msgid "Existing Documents"
+msgstr ""
+
+#: includes/class-document-library.php:171
+msgid "No documents uploaded yet."
+msgstr ""
+
+#: includes/class-document-library.php:181
+msgid "File"
+msgstr ""
+
+#: includes/class-document-library.php:182
+msgid "Size"
+msgstr ""
+
+#: includes/class-document-library.php:183
+msgid "Downloads"
+msgstr ""
+
+#: includes/class-document-library.php:184
+msgid "Visibility"
+msgstr ""
+
+#: includes/class-document-library.php:185
+msgid "Uploaded"
+msgstr ""
+
+#: includes/class-document-library.php:227
+msgid "Download"
+msgstr ""
+
+#: includes/class-document-library.php:360
+msgid "Are you sure you want to delete this document?"
+msgstr ""
+
+#: templates/admin/students-list.php:41
+msgid "Filter"
+msgstr ""
+
+#: templates/admin/students-list.php:58
+msgid "Search students..."
+msgstr ""
+
+#: templates/admin/students-list.php:67
+msgid "Search"
+msgstr ""
+
+#: includes/class-admin.php:153
+msgid "Search users..."
+msgstr ""
+
+#: includes/class-admin.php:154
+msgid "Search FluentCRM contacts..."
+msgstr ""
+
+#: templates/admin/student-form.php:30
+msgid "Fill in the student details below. You can connect to a WordPress user or FluentCRM contact, or provide personal information directly."
+msgstr ""
+
+#: templates/admin/student-form.php:46
+msgid "WordPress User"
+msgstr ""
+
+#: templates/admin/student-form.php:58
+msgid "Select a WordPress user to associate with this student."
+msgstr ""
+
+#: templates/admin/student-form.php:64
+msgid "FluentCRM Contact"
+msgstr ""
+
+#: templates/admin/student-form.php:69
+msgid "Contact ID: "
+msgstr ""
+
+#: templates/admin/student-form.php:73
+msgid "Select a FluentCRM contact to associate with this student."
+msgstr ""
+
+#: templates/admin/student-form.php:84
+msgid "Select Year Level"
+msgstr ""
+
+#: templates/admin/student-form.php:94
+msgid "Select the year level for this student."
+msgstr ""
+
+#: templates/admin/student-form.php:103
+msgid "Optional internal identifier for this student."
+msgstr ""
+
+#: templates/admin/student-form.php:121
+msgid "Personal Information"
+msgstr ""
+
+#: templates/admin/student-form.php:129
+msgid "Enter first name..."
+msgstr ""
+
+#: templates/admin/student-form.php:137
+msgid "Enter last name..."
+msgstr ""
+
+#: templates/admin/student-form.php:171
+msgid "Enter email address..."
+msgstr ""
+
+#: templates/admin/student-form.php:179
+msgid "Enter phone number..."
+msgstr ""
+
+#: templates/admin/student-form.php:202
+msgid "Address Information"
+msgstr ""
+
+#: templates/admin/student-form.php:210
+msgid "Enter full address..."
+msgstr ""
+
+#: templates/admin/student-form.php:218
+msgid "Enter city..."
+msgstr ""
+
+#: templates/admin/student-form.php:234
+msgid "Enter country..."
+msgstr ""
+
+#: templates/admin/student-form.php:249
+msgid "Update Student"
+msgstr ""
+
+#: templates/admin/student-form.php:249
+msgid "Add Student"
+msgstr ""
+
+#: templates/admin/student-view.php:31
+msgid "Edit Student"
+msgstr ""
+
+#: templates/admin/student-view.php:140
+msgid "Add Hours"
+msgstr ""
+
+#: templates/admin/student-view.php:245
+msgid "Add Exam"
+msgstr ""
+
+#: templates/admin/student-view.php:330
+msgid "Add Seminar"
+msgstr ""
+
+#: templates/admin/student-view.php:445
+msgid "Add Tuition Fee"
+msgstr ""
+
+#: templates/admin/student-view.php:216
+msgid "Edit"
+msgstr ""
+
+#: templates/admin/student-view.php:220
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/student-view.php:100
+msgid "WP User ID"
+msgstr ""
+
+#: templates/admin/student-view.php:106
+msgid "FluentCRM ID"
+msgstr ""
+
+#: templates/admin/student-view.php:111
+msgid "Created"
+msgstr ""
+
+#: templates/admin/student-view.php:185
+msgid "Actions"
+msgstr ""
+
+#: templates/admin/students-list.php:114
+msgid "Last Updated"
+msgstr ""
+
+#: templates/admin/students-list.php:194
+msgid "View"
+msgstr ""
+
+#: templates/admin/students-list.php:202
+msgid "Edit"
+msgstr ""
+
+#: templates/admin/students-list.php:211
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/student-view.php:815
+msgid "Edit Hours"
+msgstr ""
+
+#: templates/admin/student-view.php:911
+msgid "Edit Exam"
+msgstr ""
+
+#: includes/class-shortcodes.php:983
+msgid "Already Registered"
+msgstr ""
+
+#: includes/class-shortcodes.php:984
+msgid "You are already registered and logged in."
+msgstr ""
+
+#: includes/class-shortcodes.php:995
+msgid "Student Registration"
+msgstr ""
+
+#: includes/class-shortcodes.php:996
+msgid "Create your student account to access learning materials and track your progress."
+msgstr ""
+
+#: includes/class-shortcodes.php:1004
+msgid "Personal Information"
+msgstr ""
+
+#: includes/class-shortcodes.php:1009
+msgid "First Name"
+msgstr ""
+
+#: includes/class-shortcodes.php:1014
+msgid "Enter your first name"
+msgstr ""
+
+#: includes/class-shortcodes.php:1020
+msgid "Pass Rate"
+msgstr ""
+
+#: includes/class-shortcodes.php:802
+msgid "Total Exams"
+msgstr ""
+
+#: includes/class-shortcodes.php:806
+msgid "Passed Exams"
+msgstr ""
+
+#: includes/class-shortcodes.php:810
+msgid "Average Score"
+msgstr ""
+
+#: includes/class-shortcodes.php:1025
+msgid "Enter your last name"
+msgstr ""
+
+#: includes/class-shortcodes.php:1031
+msgid "Birth Name"
+msgstr ""
+
+#: includes/class-shortcodes.php:1035
+msgid "Enter birth name if different"
+msgstr ""
+
+#: includes/class-shortcodes.php:1041
+msgid "Mother Name"
+msgstr ""
+
+#: includes/class-shortcodes.php:1046
+msgid "Enter your mother's name"
+msgstr ""
+
+#: includes/class-shortcodes.php:1052
+msgid "Birth Date"
+msgstr ""
+
+#: includes/class-shortcodes.php:1060
+msgid "Phone Number"
+msgstr ""
+
+#: includes/class-shortcodes.php:1065
+msgid "Enter your phone number"
+msgstr ""
+
+#: includes/class-shortcodes.php:1072
+msgid "Address Information"
+msgstr ""
+
+#: includes/class-shortcodes.php:1078
+msgid "Address"
+msgstr ""
+
+#: includes/class-shortcodes.php:1083
+msgid "Enter your full address"
+msgstr ""
+
+#: includes/class-shortcodes.php:1089
+msgid "City"
+msgstr ""
+
+#: includes/class-shortcodes.php:1094
+msgid "Enter your city"
+msgstr ""
+
+#: includes/class-shortcodes.php:1100
+msgid "Postal Code"
+msgstr ""
+
+#: includes/class-shortcodes.php:1105
+msgid "Enter postal code"
+msgstr ""
+
+#: includes/class-shortcodes.php:1111
+msgid "Country"
+msgstr ""
+
+#: includes/class-shortcodes.php:1116
+msgid "Enter your country"
+msgstr ""
+
+#: includes/class-shortcodes.php:1122
+msgid "Account Information"
+msgstr ""
+
+#: includes/class-shortcodes.php:1128
+msgid "Email Address"
+msgstr ""
+
+#: includes/class-shortcodes.php:1133
+msgid "Enter your email address"
+msgstr ""
+
+#: includes/class-shortcodes.php:1139
+msgid "Username"
+msgstr ""
+
+#: includes/class-shortcodes.php:1144
+msgid "Choose a username"
+msgstr ""
+
+#: includes/class-shortcodes.php:1150
+msgid "Password"
+msgstr ""
+
+#: includes/class-shortcodes.php:1155
+msgid "Enter password (min. 8 characters)"
+msgstr ""
+
+#: includes/class-shortcodes.php:1156
+msgid "Must contain at least 8 characters with uppercase, lowercase and numbers"
+msgstr ""
+
+#: includes/class-shortcodes.php:1162
+msgid "Confirm Password"
+msgstr ""
+
+#: includes/class-shortcodes.php:1167
+msgid "Confirm your password"
+msgstr ""
+
+#: includes/class-shortcodes.php:1173
+msgid "Terms and Privacy"
+msgstr ""
+
+#: includes/class-shortcodes.php:1181
+msgid "I accept the"
+msgstr ""
+
+#: includes/class-shortcodes.php:1182
+msgid "Terms and Conditions"
+msgstr ""
+
+#: includes/class-shortcodes.php:1193
+msgid "Privacy Policy"
+msgstr ""
+
+#: includes/class-shortcodes.php:1215
+msgid "Register as Student"
+msgstr ""
+
+# Validation Messages
+#: includes/class-shortcodes.php:1255
+msgid "Security Error"
+msgstr ""
+
+#: includes/class-shortcodes.php:1256
+msgid "Invalid security token. Please try again."
+msgstr ""
+
+#: includes/class-shortcodes.php:1267
+msgid "Field %s is required."
+msgstr ""
+
+#: includes/class-shortcodes.php:1273
+msgid "You must accept the Terms and Conditions."
+msgstr ""
+
+#: includes/class-shortcodes.php:1277
+msgid "You must accept the Privacy Policy."
+msgstr ""
+
+#: includes/class-shortcodes.php:1283
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-shortcodes.php:1288
+msgid "This email address is already registered."
+msgstr ""
+
+#: includes/class-shortcodes.php:1294
+msgid "This username is already taken."
+msgstr ""
+
+#: includes/class-shortcodes.php:1302
+msgid "Password must be at least 8 characters long."
+msgstr ""
+
+#: includes/class-shortcodes.php:1306
+msgid "Password must contain at least one uppercase letter, one lowercase letter, and one number."
+msgstr ""
+
+#: includes/class-shortcodes.php:1310
+msgid "Passwords do not match."
+msgstr ""
+
+#: includes/class-shortcodes.php:1316
+msgid "Registration Failed"
+msgstr ""
+
+#: includes/class-shortcodes.php:1340
+msgid "Failed to create student record. Please try again."
+msgstr ""
+
+#: includes/class-shortcodes.php:1407
+msgid "Registration Successful!"
+msgstr ""
+
+#: includes/class-shortcodes.php:1408
+msgid "Welcome! Your student account has been created and you are now logged in."
+msgstr ""
+
+# JavaScript Validation Messages
+#: includes/class-shortcodes.php:1220
+msgid "Password must contain at least 8 characters with uppercase, lowercase and numbers"
+msgstr ""
+
+#: includes/class-shortcodes.php:1229
+#: includes/class-shortcodes.php:1239
+msgid "Passwords do not match"
+msgstr ""
+
+# Student Data Display Strings
+#: includes/class-shortcodes.php:139
+msgid "Student Information"
+msgstr ""
+
+#: includes/class-shortcodes.php:146
+msgid "Personal Details"
+msgstr ""
+
+#: includes/class-shortcodes.php:150
+msgid "Name:"
+msgstr ""
+
+#: includes/class-shortcodes.php:163
+msgid "Internal Code:"
+msgstr ""
+
+#: includes/class-shortcodes.php:168
+msgid "Email:"
+msgstr ""
+
+#: includes/class-shortcodes.php:181
+msgid "Birth Name:"
+msgstr ""
+
+#: includes/class-shortcodes.php:186
+msgid "Mother Name:"
+msgstr ""
+
+#: includes/class-shortcodes.php:191
+msgid "Phone:"
+msgstr ""
+
+#: includes/class-shortcodes.php:196
+msgid "Birth Date:"
+msgstr ""
+
+#: includes/class-shortcodes.php:204
+msgid "Academic Status"
+msgstr ""
+
+#: includes/class-shortcodes.php:208
+msgid "Status:"
+msgstr ""
+
+#: includes/class-shortcodes.php:221
+msgid "Address:"
+msgstr ""
+
+#: includes/class-shortcodes.php:226
+msgid "City:"
+msgstr ""
+
+#: includes/class-shortcodes.php:231
+msgid "Postal Code:"
+msgstr ""
+
+#: includes/class-shortcodes.php:236
+msgid "Country:"
+msgstr ""
+
+#: includes/class-shortcodes.php:245
+msgid "Notes"
+msgstr ""
+
+#: includes/class-shortcodes.php:254
+msgid "Created:"
+msgstr ""
+
+#: includes/class-shortcodes.php:255
+msgid "Last Updated:"
+msgstr ""
+
+#: templates/admin/students-list.php:18
+msgid "All Statuses"
+msgstr ""
+
+#: templates/admin/students-list.php:19
+msgid "Active"
+msgstr ""
+
+#: templates/admin/students-list.php:20
+msgid "Archived"
+msgstr ""
+
+#: templates/admin/students-list.php:21
+msgid "Suspended"
+msgstr ""
+
+#: templates/admin/student-form.php:12
+msgid "Edit Student"
+msgstr ""
+
+#: templates/admin/student-form.php:12
+msgid "Add New Student"
+msgstr ""
+
+#: templates/admin/student-form.php:22
+msgid "WordPress User"
+msgstr ""
+
+#: templates/admin/student-form.php:35
+msgid "FluentCRM Contact"
+msgstr ""
+
+#: templates/admin/student-form.php:48
+msgid "Internal Code"
+msgstr ""
+
+#: templates/admin/student-form.php:55
+msgid "Status"
+msgstr ""
+
+#: templates/admin/import.php:8
+msgid "CSV Import"
+msgstr ""
+
+#: templates/admin/import.php:18
+msgid "Import Type"
+msgstr ""
+
+#: templates/admin/import.php:22
+msgid "Select import type..."
+msgstr ""
+
+#: templates/admin/import.php:23
+msgid "Hours"
+msgstr ""
+
+#: templates/admin/import.php:24
+msgid "Exams"
+msgstr ""
+
+#: templates/admin/import.php:25
+msgid "Seminars"
+msgstr ""
+
+#: templates/admin/reports.php:8
+msgid "Generate Report"
+msgstr ""
+
+#: templates/admin/reports.php:16
+msgid "Report Type"
+msgstr ""
+
+#: templates/admin/reports.php:20
+msgid "Student Summary"
+msgstr ""
+
+#: templates/admin/reports.php:21
+msgid "Hours Report"
+msgstr ""
+
+#: templates/admin/reports.php:22
+msgid "Exam Results"
+msgstr ""
+
+#: templates/admin/reports.php:23
+msgid "Seminar Attendance"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:35
+msgid "Student Activities"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:43
+msgid "No student record found for this contact."
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:47
+msgid "Student Learning Activities"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:65
+msgid "Total Hours"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:70
+msgid "Exams"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:75
+msgid "Seminars"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:84
+msgid "Recent Activities"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:100
+msgid "View All Activities"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:137
+msgid "Learning Hours Added"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:139
+msgid "Semester: %s, Total: %s hours"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:158
+msgid "Exam Result"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:160
+msgid "Subject: %s, Result: %s%% (%s)"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:180
+msgid "Seminar Participation"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:182
+msgid "Name: %s, Hours: %s, Participated: %s"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:186
+msgid "Yes"
+msgstr ""
+
+#: includes/class-fluentcrm-profile-integration.php:186
+msgid "No"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:65
+msgid "Learning Hours Added"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:70
+msgid "Semester"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:73
+msgid "Absence"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:75
+msgid "days"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:77
+msgid "Practice"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:79
+msgid "minutes"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:81
+msgid "Date"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:87
+msgid "Exam Result"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:92
+msgid "Subject"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:95
+msgid "Type"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:98
+msgid "Result"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:102
+msgid "Score"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:116
+msgid "Seminar Participation"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:122
+msgid "Name"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:125
+msgid "Hours"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:128
+msgid "Participated"
+msgstr ""
+
+#: includes/class-fluentcrm-notes.php:131
+msgid "Certificate"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:62
+msgid "Student Profile Created"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:65
+msgid "Student profile created with internal code: %s"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:82
+msgid "Status changed from %s to %s"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:90
+msgid "Internal code changed from %s to %s"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:98
+msgid "Student Profile Updated"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:112
+msgid "Student Status Changed"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:130
+msgid "Added %s hours for semester %s"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:142
+msgid "Exam Result Added"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:145
+msgid "Exam: %s - Result: %s%% (%s)"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:166
+msgid "Seminar: %s - Participated: %s"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:177
+msgid "Student Management"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:179
+msgid "Triggered when a student status changes"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:184
+msgid "Excellent Exam Result"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:186
+msgid "Triggered when student achieves 90%+ exam result"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:193
+msgid "Student Status"
+msgstr ""
+
+#: includes/class-fluentcrm-hooks.php:195
+msgid "Check student current status"
+msgstr ""
+
+# Student Shortcodes Menu Strings
+#: includes/class-shortcodes.php:1736
+msgid "Student Manager Shortcodes"
+msgstr ""
+
+#: includes/class-shortcodes.php:1737
+msgid "Available shortcodes for displaying student data on your website"
+msgstr ""
+
+#: includes/class-shortcodes.php:1751
+msgid "Student Data"
+msgstr ""
+
+#: includes/class-shortcodes.php:1753
+msgid "Displays comprehensive student information including personal details and academic status."
+msgstr ""
+
+#: includes/class-shortcodes.php:1758
+msgid "Shows current logged-in user's data"
+msgstr ""
+
+#: includes/class-shortcodes.php:1762
+msgid "Shows specific student by internal code"
+msgstr ""
+
+#: includes/class-shortcodes.php:1766
+msgid "Shows specific student by ID"
+msgstr ""
+
+#: includes/class-shortcodes.php:1779
+msgid "Practice Hours"
+msgstr ""
+
+#: includes/class-shortcodes.php:1781
+msgid "Displays student practice hours with statistics and absence tracking."
+msgstr ""
+
+#: includes/class-shortcodes.php:1786
+msgid "Shows current user's practice hours"
+msgstr ""
+
+#: includes/class-shortcodes.php:1790
+msgid "Shows specific student's hours"
+msgstr ""
+
+#: includes/class-shortcodes.php:1803
+msgid "Exam Results"
+msgstr ""
+
+#: includes/class-shortcodes.php:1805
+msgid "Shows exam results with scores, percentages, and pass/fail status."
+msgstr ""
+
+#: includes/class-shortcodes.php:1810
+msgid "Shows current user's exam results"
+msgstr ""
+
+#: includes/class-shortcodes.php:1814
+msgid "Shows specific student's exams"
+msgstr ""
+
+#: includes/class-shortcodes.php:1827
+msgid "Seminars"
+msgstr ""
+
+#: includes/class-shortcodes.php:1829
+msgid "Displays seminar attendance, certificates, and participation status."
+msgstr ""
+
+#: includes/class-shortcodes.php:1834
+msgid "Shows current user's seminars"
+msgstr ""
+
+#: includes/class-shortcodes.php:1838
+msgid "Shows specific student's seminars"
+msgstr ""
+
+#: includes/class-shortcodes.php:1851
+msgid "Tuition Fees"
+msgstr ""
+
+#: includes/class-shortcodes.php:1853
+msgid "Shows tuition fee records, payment status, and financial summaries."
+msgstr ""
+
+#: includes/class-shortcodes.php:1858
+msgid "Shows current user's tuition fees"
+msgstr ""
+
+#: includes/class-shortcodes.php:1862
+msgid "Shows specific student's fees"
+msgstr ""
+
+#: includes/class-shortcodes.php:1875
+msgid "Documents"
+msgstr ""
+
+#: includes/class-shortcodes.php:1877
+msgid "Displays documents available for the student's year level with download functionality."
+msgstr ""
+
+#: includes/class-shortcodes.php:1882
+msgid "Shows documents for current user's year level"
+msgstr ""
+
+#: includes/class-shortcodes.php:1891
+msgid "Usage Guidelines"
+msgstr ""
+
+#: includes/class-shortcodes.php:1894
+msgid "Authentication"
+msgstr ""
+
+#: includes/class-shortcodes.php:1896
+msgid "Shortcodes without parameters require user login"
+msgstr ""
+
+#: includes/class-shortcodes.php:1897
+msgid "Shows personalized data for logged-in users"
+msgstr ""
+
+#: includes/class-shortcodes.php:1898
+msgid "Displays appropriate messages for non-logged users"
+msgstr ""
+
+#: includes/class-shortcodes.php:1902
+msgid "Parameters"
+msgstr ""
+
+#: includes/class-shortcodes.php:1904
+msgid "Student's unique code"
+msgstr ""
+
+#: includes/class-shortcodes.php:1905
+msgid "Student's database ID"
+msgstr ""
+
+#: includes/class-shortcodes.php:1906
+msgid "Parameters override automatic user detection"
+msgstr ""
+
+#: includes/class-shortcodes.php:1910
+msgid "Styling"
+msgstr ""
+
+#: includes/class-shortcodes.php:1912
+msgid "Uses Tailwind CSS for responsive design"
+msgstr ""
+
+#: includes/class-shortcodes.php:1913
+msgid "Automatically loads CSS when shortcodes are used"
+msgstr ""
+
+#: includes/class-shortcodes.php:1914
+msgid "Modern, mobile-friendly interface"
+msgstr ""
+
+#: includes/class-shortcodes.php:1918
+msgid "Features"
+msgstr ""
+
+#: includes/class-shortcodes.php:1920
+msgid "Real-time data from database"
+msgstr ""
+
+#: includes/class-shortcodes.php:1921
+msgid "Statistics and summaries included"
+msgstr ""
+
+#: includes/class-shortcodes.php:1922
+msgid "Year level integration for context"
+msgstr ""
+
+#: includes/class-shortcodes.php:1930
+msgid "Quick Copy - Most Common Usage"
+msgstr ""
+
+# Student Hours Course-related Strings
+#: includes/class-shortcodes.php:398
+msgid "No Course Specified"
+msgstr ""
+
+#: includes/class-shortcodes.php:417
+msgid "No practice hours recorded yet."
+msgstr ""
+
+#: includes/class-shortcodes.php:431
+msgid "Total: %s hours | Absences: %s days"
+msgstr ""
+
+#: includes/class-shortcodes.php:440
+msgid "Semester"
+msgstr ""
+
+#: includes/class-shortcodes.php:441
+msgid "Practice Minutes"
+msgstr ""
+
+#: includes/class-shortcodes.php:442
+msgid "Practice Hours"
+msgstr ""
+
+#: includes/class-shortcodes.php:443
+msgid "Absence Days"
+msgstr ""
+
+#: includes/class-shortcodes.php:444
+msgid "Date"
+msgstr ""
+
+#: includes/class-shortcodes.php:454
+#: includes/class-shortcodes.php:463
+msgid "min"
+msgstr ""
+
+#: includes/class-shortcodes.php:461
+#: includes/class-shortcodes.php:516
+#: includes/class-shortcodes.php:553
+#: includes/class-shortcodes.php:555
+msgid "days"
+msgstr ""
+
+#: includes/class-shortcodes.php:479
+msgid "Overall Summary Statistics"
+msgstr ""
+
+#: includes/class-shortcodes.php:490
+#: includes/class-shortcodes.php:527
+msgid "Total Hours"
+msgstr ""
+
+#: includes/class-shortcodes.php:498
+msgid "Total Courses"
+msgstr ""
+
+#: includes/class-shortcodes.php:506
+msgid "Total Records"
+msgstr ""
+
+#: includes/class-shortcodes.php:514
+msgid "Total Absences"
+msgstr ""
+
+#: includes/class-shortcodes.php:521
+msgid "Hours by Course"
+msgstr ""
+
+#: includes/class-shortcodes.php:526
+msgid "Course"
+msgstr ""
+
+#: includes/class-shortcodes.php:528
+msgid "Records"
+msgstr ""
+
+#: includes/class-shortcodes.php:529
+msgid "Absences"
+msgstr ""
+
+#: includes/class-shortcodes.php:530
+msgid "Percentage"
+msgstr ""
+
+#: includes/class-admin.php:104
+#: includes/class-admin.php:105
+msgid "Settings"
+msgstr ""
+
+#: includes/class-year-levels.php:33
+#: includes/class-year-levels.php:34
+msgid "Year Levels"
+msgstr ""
+
+#: includes/class-document-library.php:35
+#: includes/class-document-library.php:36
+msgid "Document Library"
+msgstr ""
+
+#: includes/class-courses.php:33
+#: includes/class-courses.php:34
+msgid "Courses"
+msgstr ""
+
+#: includes/class-schedule-manager.php:43
+#: includes/class-schedule-manager.php:44
+msgid "Schedule Editor"
+msgstr ""
+
+#: templates/admin/student-form.php:27
+msgid "Edit Student Information"
+msgstr ""
+
+#: templates/admin/students-list.php:48
+msgid "Showing %d of %d students"
+msgstr ""
+
+#: templates/admin/students-list.php:77
+msgid "Page %d of %d"
+msgstr ""
+
+#: templates/admin/students-list.php:139
+msgid "Unknown"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:102
+msgid "Choose the color for the schedule header"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:120
+msgid "Active Schedule"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:122
+msgid "Uncheck to disable this schedule"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:135
+msgid "Column Names"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:136
+msgid "Time, Monday, Tuesday, Wednesday, Thursday, Friday"
+msgstr ""
+
+#: templates/admin/schedule-editor.php:137
+msgid "Enter column names separated by commas"
+msgstr ""
+
+#: includes/class-shortcodes.php:719
+msgid "Date"
+msgstr ""
+
+#: includes/class-shortcodes.php:871
+msgid "Date"
+msgstr ""
+
+#: includes/class-shortcodes.php:1017
+msgid "Date"
+msgstr ""
+
+#: includes/class-shortcodes.php:1877
+msgid "Upload Date"
+msgstr ""
+
+#: includes/class-shortcodes.php:1878
+msgid "Action"
+msgstr ""
+
+#: templates/admin/import.php:196
+msgid "CSV Data Import"
+msgstr ""
+
+#: templates/admin/import.php:197
+msgid "Import student data, hours, exams, and seminars with intelligent column mapping"
+msgstr ""
+
+#: templates/admin/import.php:203
+msgid "Choose Type"
+msgstr ""
+
+#: templates/admin/import.php:207
+msgid "Upload CSV"
+msgstr ""
+
+#: templates/admin/import.php:211
+msgid "Map Columns"
+msgstr ""
+
+#: templates/admin/import.php:215
+msgid "Import Data"
+msgstr ""
+
+#: templates/admin/import.php:228
+msgid "What would you like to import?"
+msgstr ""
+
+#: templates/admin/import.php:234
+msgid "Import student profiles and contact details"
+msgstr ""
+
+#: templates/admin/import.php:239
+msgid "Import student practice hours and attendance"
+msgstr ""
+
+#: templates/admin/import.php:244
+msgid "Import exam scores and results"
+msgstr ""
+
+#: templates/admin/import.php:249
+msgid "Import seminar attendance and certificates"
+msgstr ""
+
+#: templates/admin/import.php:265
+msgid "Year Level (Optional)"
+msgstr ""
+
+#: templates/admin/import.php:268
+msgid "Select year level (optional)"
+msgstr ""
+
+#: templates/admin/import.php:276
+msgid "Apply this year level to all imported students/records."
+msgstr ""
+
+#: templates/admin/import.php:283
+msgid "Course (Optional)"
+msgstr ""
+
+#: templates/admin/import.php:286
+msgid "Select course (optional)"
+msgstr ""
+
+#: templates/admin/import.php:294
+msgid "Apply this course to all imported hour and exam records."
+msgstr ""
+
+#: templates/admin/import.php:301
+msgid "Upload Your CSV File"
+msgstr ""
+
+#: templates/admin/import.php:305
+msgid "Drop your CSV file here or click to browse"
+msgstr ""
+
+#: templates/admin/import.php:306
+msgid "Supports .csv files up to 2MB"
+msgstr ""
+
+#: templates/admin/import.php:309
+msgid "After upload, you'\''ll be able to map your CSV columns to database fields using our visual interface."
+msgstr ""
+
+#: templates/admin/import.php:319
+msgid "Import in Progress..."
+msgstr ""
+
+#: templates/admin/import.php:323
+msgid "Please wait while we process your data..."
+msgstr ""
+
+#: templates/admin/import.php:337
+msgid "🎯 Map Your CSV Columns"
+msgstr ""
+
+#: templates/admin/import.php:341
+msgid "Smart column detection has pre-mapped your fields. Review and adjust as needed:"
+msgstr ""
+
+#: templates/admin/import.php:345
+msgid "Cancel"
+msgstr ""
+
+#: templates/admin/import.php:346
+msgid "✨ Start Import"
+msgstr ""
+
+#: templates/admin/import.php:355
+msgid "CSV Format Guide"
+msgstr ""
+
+#: templates/admin/import.php:356
+msgid "Don'\''t worry about exact column names - our smart mapping will detect your fields automatically!"
+msgstr ""
+
+#: templates/admin/import.php:366
+msgid "Import student profiles and contact details"
+msgstr ""
+
+#: templates/admin/import.php:378
+msgid "Import practice hours and attendance records"
+msgstr ""
+
+#: templates/admin/import.php:390
+msgid "Import exam scores and results"
+msgstr ""
+
+#: templates/admin/import.php:402
+msgid "Import seminar attendance and certificates"
+msgstr ""
+
+#: templates/admin/import.php:410
+msgid "Pro Tips"
+msgstr ""
+
+#: templates/admin/import.php:412
+msgid "Use any column names you want - our smart detection will map them automatically"
+msgstr ""
+
+#: templates/admin/import.php:413
+msgid "Date formats: YYYY-MM-DD, DD/MM/YYYY, or DD.MM.YYYY all work perfectly"
+msgstr ""
+
+#: templates/admin/import.php:414
+msgid "Students are matched by email first, then by name for maximum accuracy"
+msgstr ""
+
+#: templates/admin/import.php:415
+msgid "Duplicate records are automatically detected and skipped"
+msgstr ""
+
+#: templates/admin/import.php:366
+msgid "Import complete student profiles with all personal and contact information"
+msgstr ""
+
+#: templates/admin/import.php:369
+msgid "📋 Required Fields"
+msgstr ""
+
+#: templates/admin/import.php:378
+msgid "📝 Optional Fields"
+msgstr ""
+
+#: templates/admin/import.php:371
+msgid "Valid email address (unique identifier)"
+msgstr ""
+
+#: templates/admin/import.php:372
+msgid "Student's first name"
+msgstr ""
+
+#: templates/admin/import.php:373
+msgid "Student's last name"
+msgstr ""
+
+#: templates/admin/import.php:380
+msgid "Student ID/code (alphanumeric)"
+msgstr ""
+
+#: templates/admin/import.php:381
+msgid "Birth name if different"
+msgstr ""
+
+#: templates/admin/import.php:382
+msgid "Mother's full name"
+msgstr ""
+
+#: templates/admin/import.php:383
+msgid "Phone number (any format)"
+msgstr ""
+
+#: templates/admin/import.php:384
+msgid "YYYY-MM-DD, DD/MM/YYYY, DD.MM.YYYY"
+msgstr ""
+
+#: templates/admin/import.php:385
+msgid "City/place of birth"
+msgstr ""
+
+#: templates/admin/import.php:386
+msgid "Full address"
+msgstr ""
+
+#: templates/admin/import.php:387
+msgid "City name"
+msgstr ""
+
+#: templates/admin/import.php:388
+msgid "Postal/ZIP code"
+msgstr ""
+
+#: templates/admin/import.php:389
+msgid "Country name"
+msgstr ""
+
+#: templates/admin/import.php:390
+msgid "active, inactive, graduated, etc."
+msgstr ""
+
+#: templates/admin/import.php:405
+msgid "Import detailed practice hours, attendance and semester records"
+msgstr ""
+
+#: templates/admin/import.php:410
+msgid "Student email (for identification)"
+msgstr ""
+
+#: templates/admin/import.php:411
+msgid "Record date (YYYY-MM-DD, DD/MM/YYYY, DD.MM.YYYY)"
+msgstr ""
+
+#: templates/admin/import.php:412
+msgid "Semester name/number (e.g., \"2024/1\", \"Fall 2024\")"
+msgstr ""
+
+#: templates/admin/import.php:413
+msgid "Practice time in minutes (number)"
+msgstr ""
+
+#: templates/admin/import.php:414
+msgid "Absence days count (number)"
+msgstr ""
+
+#: templates/admin/import.php:421
+msgid "Additional notes or comments"
+msgstr ""
+
+#: templates/admin/import.php:436
+msgid "Import comprehensive exam results with scores, grades and certificates"
+msgstr ""
+
+#: templates/admin/import.php:441
+msgid "Exam subject/course name"
+msgstr ""
+
+#: templates/admin/import.php:442
+msgid "Exam date (YYYY-MM-DD, DD/MM/YYYY, DD.MM.YYYY)"
+msgstr ""
+
+#: templates/admin/import.php:443
+msgid "Type of exam (e.g., \"midterm\", \"final\", \"quiz\")"
+msgstr ""
+
+#: templates/admin/import.php:444
+msgid "Grade/result (e.g., \"A\", \"passed\", \"5\")"
+msgstr ""
+
+#: templates/admin/import.php:451
+msgid "Score percentage (0-100)"
+msgstr ""
+
+#: templates/admin/import.php:452
+msgid "Raw score points (number)"
+msgstr ""
+
+#: templates/admin/import.php:453
+msgid "Certificate number/ID"
+msgstr ""
+
+#: templates/admin/import.php:470
+msgid "Import seminar participation records with attendance tracking and certificates"
+msgstr ""
+
+#: templates/admin/import.php:475
+msgid "Seminar date (YYYY-MM-DD, DD/MM/YYYY, DD.MM.YYYY)"
+msgstr ""
+
+#: templates/admin/import.php:476
+msgid "Name/title of the seminar"
+msgstr ""
+
+#: templates/admin/import.php:477
+msgid "Duration in hours (number, e.g., 8, 4.5)"
+msgstr ""
+
+#: templates/admin/import.php:484
+msgid "Year level ID (number, or set globally)"
+msgstr ""
+
+#: templates/admin/import.php:485
+msgid "Participation status (true/false, yes/no, 1/0)"
+msgstr ""
+
+#: templates/admin/import.php:486
+msgid "Certificate number/ID if issued"
+msgstr ""
+
+#: templates/admin/settings.php:67
+#: templates/admin/settings.php:766
+msgid "Display Options"
+msgstr ""
+
+#: templates/admin/settings.php:767
+msgid "Configure which columns are visible in tables and shortcodes."
+msgstr ""
+
+#: templates/admin/settings.php:775
+msgid "Hours Table Columns"
+msgstr ""
+
+#: templates/admin/settings.php:776
+msgid "Select which columns should be visible in the hours table (admin view and shortcode)."
+msgstr ""
+
+#: templates/admin/settings.php:801
+msgid "(required)"
+msgstr ""
+
+#: templates/admin/settings.php:819
+msgid "Reset to Defaults"
+msgstr ""
+
+#: templates/admin/settings.php:828
+msgid "Save Display Settings"
+msgstr ""
+
+#: templates/admin/settings.php:1179
+msgid "Error saving display settings."
+msgstr ""
+
+#: templates/admin/settings.php:1205
+msgid "Error resetting display settings."
+msgstr ""
+
+#: templates/admin/settings.php:1191
+msgid "Are you sure you want to reset all display options to their default values?"
+msgstr ""
+
+#: includes/class-admin.php:1811
+msgid "Display settings saved successfully."
+msgstr ""
+
+#: includes/class-admin.php:1815
+msgid "Error saving display settings."
+msgstr ""
+
+#: includes/class-admin.php:1847
+msgid "Display settings reset to defaults successfully."
+msgstr ""
+
+#: includes/class-admin.php:1851
+msgid "Error resetting display settings."
+msgstr ""
+
+#: includes/class-display-options.php:104
+msgid "Date"
+msgstr ""
+
+#: includes/class-display-options.php:105
+msgid "Type"
+msgstr ""
+
+#: includes/class-display-options.php:106
+msgid "Note"
+msgstr ""
+
+#: includes/class-admin.php:845
+msgid "Please provide at least one field to save."
+msgstr ""
+
+#: includes/class-admin.php:851
+msgid "Invalid date format. Use YYYY-MM-DD."
+msgstr ""
+
+#: includes/class-shortcodes.php:523
+msgid "Total: %s hours"
+msgstr ""
+
+#: includes/class-shortcodes.php:526
+msgid "Absences: %s days"
+msgstr ""
+
+#: templates/admin/student-view.php:442
+#: templates/admin/partials/seminars-table.php:11
+#: includes/class-shortcodes.php:823
+msgid "Start Date"
+msgstr ""
+
+#: templates/admin/student-view.php:447
+#: templates/admin/partials/seminars-table.php:15
+#: includes/class-shortcodes.php:824
+msgid "End Date"
+msgstr ""
+
+#: templates/admin/student-view.php:447
+msgid "(optional - for multi-day seminars)"
+msgstr ""
+
+#: templates/admin/partials/seminars-table.php:19
+msgid "Seminar Name"
+msgstr ""
+
+#: templates/admin/student-view.php:538
+msgid "Seminar"
+msgstr ""
+
+#: templates/admin/student-view.php:540
+msgid "Select Seminar"
+msgstr ""
+
+#: templates/admin/student-view.php:554
+msgid "Payment Type"
+msgstr ""
+
+#: templates/admin/student-view.php:558
+msgid "New Fee (Full amount)"
+msgstr ""
+
+#: templates/admin/student-view.php:562
+msgid "Payment for existing fee"
+msgstr ""
+
+#: templates/admin/student-view.php:568
+msgid "Select Existing Fee"
+msgstr ""
+
+#: templates/admin/student-view.php:570
+msgid "Select Fee"
+msgstr ""
+
+#: templates/admin/student-view.php:581
+msgid "Payment Amount (Ft)"
+msgstr ""
+
+#: templates/admin/student-view.php:972
+msgid "Remaining"
+msgstr ""
+
+#: templates/admin/student-view.php:985
+msgid "Remaining to pay"
+msgstr ""
+
+#: templates/admin/student-view.php:997
+msgid "Add Payment"
+msgstr ""
+
+#: templates/admin/partials/tuition-fees-table.php:31
+msgid "Description"
+msgstr ""
+
+#: templates/admin/partials/tuition-fees-table.php:64
+#: templates/admin/partials/tuition-fees-table.php:66
+msgid "Tuition Fee"
+msgstr ""
+
+#: templates/admin/partials/tuition-fees-table.php:107
+msgid "+ Add Payment"
+msgstr ""
+
+#: templates/admin/partials/tuition-fees-table.php:119
+msgid "Payment"
+msgstr ""
+
+#: templates/admin/student-view.php:577
+msgid "Total Amount Payable (Ft)"
+msgstr ""
+
+#: templates/admin/student-view.php:582
+msgid "Paid Amount (Ft)"
+msgstr ""
+
+#: includes/class-admin.php:114
+#: includes/class-admin.php:115
+msgid "Seminars"
+msgstr ""
+
+#: templates/admin/global-seminars.php:24
+msgid "Global Seminars"
+msgstr ""
+
+#: templates/admin/global-seminars.php:26
+msgid "Add New Seminar"
+msgstr ""
+
+#: templates/admin/global-seminars.php:34
+msgid "Search seminars..."
+msgstr ""
+
+#: templates/admin/global-seminars.php:37
+msgid "All Status"
+msgstr ""
+
+#: templates/admin/global-seminars.php:52
+msgid "Period"
+msgstr ""
+
+#: templates/admin/global-seminars.php:58
+msgid "Assignment"
+msgstr ""
+
+#: templates/admin/global-seminars.php:75
+msgid "No global seminars found. Click \"Add New Seminar\" to create one."
+msgstr ""
+
+#: templates/admin/global-seminars.php:107
+msgid "All Students"
+msgstr ""
+
+#: templates/admin/global-seminars.php:121
+msgid "Selected"
+msgstr ""
+
+#: templates/admin/global-seminars.php:129
+msgid "students"
+msgstr ""
+
+#: templates/admin/global-seminars.php:145
+msgid "Details"
+msgstr ""
+
+#: templates/admin/global-seminars.php:164
+msgid "Add Global Seminar"
+msgstr ""
+
+#: templates/admin/global-seminars.php:172
+msgid "Seminar Name"
+msgstr ""
+
+#: templates/admin/global-seminars.php:180
+msgid "Start Date"
+msgstr ""
+
+#: templates/admin/global-seminars.php:186
+msgid "End Date"
+msgstr ""
+
+#: templates/admin/global-seminars.php:186
+msgid "optional"
+msgstr ""
+
+#: templates/admin/global-seminars.php:196
+msgid "Description"
+msgstr ""
+
+#: templates/admin/global-seminars.php:204
+msgid "Assignment Type"
+msgstr ""
+
+#: templates/admin/global-seminars.php:213
+msgid "Year Levels"
+msgstr ""
+
+#: templates/admin/global-seminars.php:216
+msgid "Manual Selection"
+msgstr ""
+
+#: templates/admin/global-seminars.php:223
+msgid "Select Year Levels"
+msgstr ""
+
+#: templates/admin/global-seminars.php:239
+msgid "Select Students..."
+msgstr ""
+
+#: templates/admin/global-seminars.php:252
+msgid "Save & Assign"
+msgstr ""
+
+#: templates/admin/global-seminars.php:264
+msgid "Select Students"
+msgstr ""
+
+#: templates/admin/global-seminars.php:269
+msgid "All Year Levels"
+msgstr ""
+
+#: templates/admin/global-seminars.php:279
+msgid "Loading students..."
+msgstr ""
+
+#: templates/admin/global-seminars.php:289
+msgid "Confirm Selection"
+msgstr ""
+
+#: templates/admin/global-seminars.php:324
+msgid "students selected"
+msgstr ""
+
+#: templates/admin/global-seminars.php:337
+msgid "Edit Global Seminar"
+msgstr ""
+
+#: templates/admin/global-seminars.php:388
+msgid "Are you sure you want to delete this seminar? Student records will be preserved but disconnected."
+msgstr ""
+
+#: templates/admin/global-seminars.php:454
+msgid "selected"
+msgstr ""
+
+#: templates/admin/global-seminars.php:491
+msgid "No students found."
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:32
+msgid "Back to Seminars"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:78
+msgid "Participants"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:92
+msgid "Selected: Mark as Participated"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:95
+msgid "Selected: Mark as Not Participated"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:101
+msgid "Tip: Select students below using checkboxes, then use these buttons for bulk actions"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:94
+msgid "Select All"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:97
+msgid "Search participants..."
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:100
+msgid "All"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:101
+msgid "Participated"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:102
+msgid "Not Participated"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:117
+msgid "Code"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:120
+msgid "Year Level"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:124
+msgid "Certificate"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:127
+msgid "Note"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:136
+msgid "No participants found."
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:172
+msgid "Certificate ID..."
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:188
+msgid "Note..."
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:211
+msgid "participants selected"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:231
+msgid "Mark selected students as participated?"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:243
+msgid "Mark selected students as NOT participated?"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php:320
+msgid "Updated successfully"
+msgstr ""
+
+#: includes/class-admin.php:2096
+msgid "Insufficient permissions."
+msgstr ""
+
+#: includes/class-admin.php:2117
+#: includes/class-admin.php:2172
+#: includes/class-admin.php:2213
+#: includes/class-admin.php:2242
+#: includes/class-admin.php:2282
+#: includes/class-admin.php:2306
+#: includes/class-admin.php:2331
+msgid "Insufficient permissions"
+msgstr ""
+
+#: includes/class-admin.php:2147
+msgid "Global seminar updated successfully."
+msgstr ""
+
+#: includes/class-admin.php:2152
+msgid "Global seminar created successfully."
+msgstr ""
+
+#: includes/class-admin.php:2156
+msgid "Error saving global seminar."
+msgstr ""
+
+#: includes/class-admin.php:2182
+msgid "Error deleting global seminar."
+msgstr ""
+
+#: includes/class-admin.php:2185
+msgid "Global seminar deleted successfully."
+msgstr ""
+
+#: includes/class-admin.php:2294
+msgid "%d student(s) updated successfully."
+msgstr ""
+
+#: includes/class-admin.php:2318
+msgid "Error updating field."
+msgstr ""
+
+#: includes/class-admin.php:2321
+msgid "Field updated successfully."
+msgstr ""
+
+#: includes/class-admin.php:2350
+msgid "%d student(s) assigned successfully."
+msgstr ""
+
+#: includes/class-global-seminars.php
+msgid "Invalid seminar ID."
+msgstr ""
+
+#: includes/class-global-seminars.php
+msgid "Seminar not found."
+msgstr ""
+
+#: templates/admin/global-seminars.php
+msgid "Manage your selected students. Uncheck to remove from selection."
+msgstr ""
+
+#: templates/admin/global-seminars.php
+msgid "Clear All"
+msgstr ""
+
+#: templates/admin/global-seminars.php
+msgid "No students selected yet."
+msgstr ""
+
+#: templates/admin/global-seminars.php
+msgid "Clear all selected students?"
+msgstr ""
+
+#: templates/admin/global-seminars.php
+msgid "Click to remove"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php
+msgid "Actions"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php
+msgid "Remove from seminar"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php
+msgid "Remove"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php
+msgid "from this seminar?"
+msgstr ""
+
+#: templates/admin/global-seminar-details.php
+msgid "This will delete their seminar record. This action cannot be undone."
+msgstr ""
+
+#: templates/admin/global-seminar-details.php
+msgid "Error removing participant. Please try again."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Invalid participant ID."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Error removing participant."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Participant removed successfully."
+msgstr ""
+
+#: includes/class-fluentform-integration.php
+msgid "-- Select Global Seminar (Optional) --"
+msgstr ""
+
+#: includes/class-fluentform-integration.php
+msgid "If you want to assign the student to an existing global seminar, select it here. Leave empty to create a custom seminar record instead."
+msgstr ""
+
+#: includes/class-fluentform-integration.php
+msgid "Required if no global seminar is selected. The name of the seminar. Can be a form field or static text."
+msgstr ""
+
+#: includes/class-fluentform-integration.php
+msgid "Required if no global seminar is selected. The start date of the seminar (format: YYYY-MM-DD)."
+msgstr ""
+
+#: includes/class-fluentform-integration.php
+msgid "Assigned to global seminar: %s"
+msgstr ""
+
+#: includes/class-fluentform-integration.php
+msgid "Seminar name is required. Either select a global seminar or provide a seminar name."
+msgstr ""
+
+#: includes/class-fluentform-integration.php
+msgid "Seminar date is required. Either select a global seminar or provide a seminar date."
+msgstr ""
+
+#: templates/admin/global-seminars.php
+msgid "Already Participant"
+msgstr ""
+
+#: includes/class-fluentform-integration.php
+msgid "Automatically created from FluentForm submission #%d"
+msgstr ""
